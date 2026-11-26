@@ -6897,7 +6897,6 @@
   <block id="9744964a1ca6fbce3b75a4f5042f9597" category="section-title">Miglioramenti alla migrazione delle Storage VM</block>
   <block id="e6567f9c034c2cedd4efbe2f207f9b2a" category="paragraph">Workload Factory offre una guida avanzata all'interno dell'interfaccia utente per la migrazione delle VM di storage. Questo include istruzioni dettagliate e una prova preliminare prima di portare la migrazione in produzione.</block>
   <block id="5d9883007f4bc5361c0311ad3ad7cfd1" category="inline-link-macro">Scopri di più sulla migrazione delle VM di storage</block>
-  <block id="f9aacc67b23285dcf36836993d0a0240" category="paragraph"><block ref="f9aacc67b23285dcf36836993d0a0240" category="inline-link-macro-rx"></block></block>
   <block id="f96336c52a88a7b30c68866854b7e3f2" category="section-title">Miglioramento della notifica e-mail del ritardo della replica</block>
   <block id="1e403f6a94558e4fb3362faed8f74a9b" category="paragraph">Quando si verifica un numero elevato di eventi correlati di ritardo della replica, Workload Factory li raggruppa automaticamente in un'unica notifica email, così non vieni sommerso dalle notifiche.</block>
   <block id="f45963c176c2d5c66e1ddbfab6e6a59e" category="section-title">Miglioramento della gestione automatica della capacità</block>
@@ -7112,4 +7111,5 @@
   <block id="e50148793a31ae443693925cfda40d91" category="paragraph">Il calcolatore confronta tutti i tipi di istanza e seleziona automaticamente l'opzione più economica. Una nuova sezione di confronto mostra le configurazioni degli host EVS affiancate, semplificando la scelta della configurazione più adatta alle tue esigenze.</block>
   <block id="0665cdd8950328e06e0db9b1e16938d3" category="inline-link-macro">Calcola il risparmio stimato per EVS</block>
   <block id="536315c4cd9e40b477f48fcc8b1863a7" category="paragraph"><block ref="536315c4cd9e40b477f48fcc8b1863a7" category="inline-link-macro-rx"></block></block>
+  <block id="d708ba996885d5ea1c1b9727bc557415" category="paragraph"><block ref="d708ba996885d5ea1c1b9727bc557415" category="inline-link-macro-rx"></block></block>
 </blocks>
