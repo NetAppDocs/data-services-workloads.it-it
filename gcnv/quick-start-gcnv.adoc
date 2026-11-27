@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: gcnv/quick-start-gcnv.html 
 keywords: set up google cloud netapp volumes, quick start,system 
-summary: Inizia a utilizzare Google Cloud NetApp Volumes assegnando i ruoli di NetApp Console, aggiungendo le credenziali e individuando un sistema. 
+summary: Inizia con Google Cloud NetApp Volumes assegnando i ruoli di NetApp Console, aggiungendo le credenziali e aggiungendo un sistema. 
 ---
 = Guida rapida a Google Cloud NetApp Volumes
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: Inizia a utilizzare Google Cloud NetApp Volumes assegnando i ruoli di N
 
 
 [role="lead"]
-Inizia a usare Google Cloud NetApp Volumes assegnando il tuo ruolo di NetApp Console, aggiungendo le credenziali e individuando un sistema.
+Inizia a utilizzare Google Cloud NetApp Volumes assegnandoti il ruolo di NetApp Console, aggiungendo le credenziali e aggiungendo un sistema.
 
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["Uno"] link:../gcnv/add-roles.html["Assegna ruoli"]
 [role="quick-margin-para"]
@@ -26,4 +26,4 @@ Nella NetApp Console, aggiungi le credenziali di Google Cloud NetApp Volumes.
 
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["Tre"] link:../gcnv/create-discover-systems.html["Aggiungi un sistema"]
 [role="quick-margin-para"]
-Nella NetApp Console, individua un sistema utilizzando le credenziali, il progetto Google Cloud e la regione supportata.
+Nella NetApp Console, aggiungi un sistema utilizzando le credenziali. Se vuoi, seleziona una regione.

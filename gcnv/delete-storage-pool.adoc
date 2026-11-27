@@ -1,0 +1,43 @@
+---
+sidebar: sidebar 
+permalink: gcnv/delete-storage-pool.html 
+keywords: delete storage pool, remove storage pool, storage pool 
+summary: Elimina un pool di storage di Google Cloud NetApp Volumes che non contiene volumi in NetApp Workload Factory. 
+---
+= Elimina un pool di storage di Google Cloud NetApp Volumes in NetApp Workload Factory
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Elimina un pool di storage che non contiene più volumi, senza utilizzare la console Google Cloud.
+
+
+
+[[before-you-begin]]
+== Prima di iniziare
+
+Assicurati che il pool di storage e il ruolo utente consentano l'eliminazione, in modo che l'opzione di eliminazione sia disponibile quando necessario.
+
+* Il pool di storage non deve contenere volumi.
+* Il pool di storage deve trovarsi nello stato Ready o Error.
+* Devi avere il ruolo di amministratore di Google Cloud NetApp Volumes.
+
+
+
+
+[[delete-a-storage-pool]]
+== Elimina un pool di storage
+
+Elimina il pool di storage solo quando sei certo che nulla dipenda da esso, perché non puoi annullare l'azione.
+
+.Passaggi
+. Accedi al link:https://console.netapp.com["NetApp Console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger serve per passare a Workloads, la voce di menu di Workload Factory"], *Workloads* > *Storage* > *Google Cloud NetApp Volumes*.
+. Nella tabella dei pool di storage, seleziona image:screenshot_gallery_options.gif["Un'icona con tre puntini."] per il pool di storage, quindi seleziona *Elimina*.
+. Nella finestra di dialogo di conferma, inserisci il testo *delete* per confermare, quindi seleziona *Delete*.
+
+
+.Risultato
+Lo stato del pool di storage cambia in Eliminazione. Al termine dell'eliminazione, Workload Factory rimuove il pool di storage dalla tabella. Se l'eliminazione non riesce, il pool di storage rimane nella tabella e viene visualizzato un messaggio di errore in link:../admin/monitor-operations.html["Tracker"].

@@ -1,10 +1,10 @@
 ---
 sidebar: sidebar 
 permalink: gcnv/create-discover-systems.html 
-keywords: Google Cloud NetApp Volumes, gcnv, volumes, create system, delete system, access key, secret key, region, availability zones, discover, storage capacity, iops, throughput, security group, security, NetApp Console 
-summary: Dalla NetApp Console, puoi creare o individuare sistemi di cloud storage per aggiungere e gestire volumi e servizi dati aggiuntivi. 
+keywords: Google Cloud NetApp Volumes, gcnv, add system, system name, credentials, region, NetApp Console 
+summary: Aggiungi un sistema Google Cloud NetApp Volumes alla NetApp Console per gestirne i pool di storage, i volumi e i servizi dati. 
 ---
-= Crea o scopri i sistemi Google Cloud NetApp Volumes in NetApp Console
+= Aggiungi un sistema Google Cloud NetApp Volumes in NetApp Console
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,33 +14,30 @@ summary: Dalla NetApp Console, puoi creare o individuare sistemi di cloud storag
 
 
 [role="lead"]
-Scopri i sistemi Google Cloud NetApp Volumes e gestisci volumi e servizi dati aggiuntivi da NetApp Console.
+Aggiungi un sistema Google Cloud NetApp Volumes in modo da poter gestire i suoi pool di storage e volumi dalla NetApp Console.
 
 
 
-[[discover-an-existing-cloud-storage-system]]
-== Scopri un sistema di cloud storage esistente
+[[add-a-system]]
+== Aggiungi un sistema
 
-Scopri i tuoi sistemi di archiviazione dalla pagina Discoverable systems.
+Registra il progetto che desideri gestire affinché Workload Factory includa i relativi pool di storage in ogni regione.
 
 .Prima di iniziare
-Inserisci le tue credenziali per Google Cloud NetApp Volumes in Workload Factory.
-
-.Informazioni su questa attività
-Puoi individuare un sistema di cloud storage una sola volta all'interno di un account e associarlo a un'unica area di lavoro. Il sistema storage può essere successivamente rimosso e riassociato a un'area di lavoro diversa.
+Aggiungi le credenziali per il tuo progetto Google Cloud NetApp Volumes in Workload Factory. link:add-credentials.html["Scopri come aggiungere le credenziali"].
 
 .Passaggi
-. Dal menu NetApp Console, seleziona *Storage*, quindi *Management* e infine *Discoverable systems*.
-. Viene visualizzato il numero di sistemi di cloud storage rilevati. Seleziona *Discover*.
-. Seleziona uno o più sistemi storage e seleziona *Discover* per aggiungerli alla pagina Systems.
+. Dal menu NetApp Console, seleziona *Archiviazione* > *Gestione* > Sistemi, quindi seleziona *Aggiungi sistema* > *Google Cloud Platform*.
+. In *Google Cloud NetApp Volumes*, seleziona *Discover*.
+. Inserisci un nome per il sistema.
+. Seleziona le credenziali di accesso al sistema.
+. Facoltativamente, seleziona una regione. Se non selezioni una regione, il sistema copre tutte le regioni.
++
+
+NOTE: La regione non limita il rilevamento. Workload Factory rileva i pool di storage in ogni regione per le credenziali. La regione che selezioni determina ciò che il sistema mostra nel canvas e ciò che usano Compliance e DRaaS.
+
+. Fai clic su *Discover*.
 
 
-[NOTE]
-====
-* Se selezioni un sistema storage senza nome, ti verrà richiesto di immettere un nome per il sistema.
-* Se selezioni un sistema storage che non dispone delle credenziali necessarie per gestirlo dalla Console, riceverai una richiesta di selezionare le credenziali con le autorizzazioni richieste.
-
-
-====
 .Risultato
-La Console mostra il tuo sistema rilevato nella pagina Systems. Puoi gestire i tuoi sistemi storage in diversi modi, ad esempio da Workloads nella NetApp Console e usando ONTAP System Manager oppure gli strumenti di gestione dello storage del tuo cloud provider.
+La NetApp Console mostra il sistema nella pagina Systems. Puoi aggiungere qualsiasi numero di sistemi per le stesse credenziali.

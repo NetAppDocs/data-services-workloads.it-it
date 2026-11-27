@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: admin/manage-genai-features.html 
-keywords: gen ai, generative ai, bedrock, ask me, custom dashboards, rules builder, cloudshell ai, ems analyzer, db log analyzer, latency analyzer, byom, bring your own model, administration 
+keywords: gen ai, generative ai, bedrock, ask me, custom dashboards, custom rules, cloudshell ai, ems analyzer, db log analyzer, latency analyzer, byom, bring your own model, administration 
 summary: 'Controlla l"accesso alle funzionalità AI basate su Bedrock in Workload Factory. Puoi disattivare le funzionalità AI oppure utilizzare Bedrock gestito da NetApp o dal cliente.' 
 ---
 = Gestisci le funzionalità di intelligenza artificiale in NetApp Workload Factory
@@ -21,7 +21,7 @@ Controlla l'accesso alle funzionalità di intelligenza artificiale in Workload F
 [[about-ai-features]]
 == Informazioni sulle funzionalità dell'IA
 
-Workload Factory include diverse funzionalità basate sull'intelligenza artificiale che migliorano la tua esperienza, come Ask Me, agenti IA, dashboard personalizzate, costruttore di regole e analizzatori per EMS, log del database e latenza.
+Workload Factory include diverse funzionalità basate sull'intelligenza artificiale che migliorano la tua esperienza, come Ask Me, agenti IA, dashboard personalizzate, regole personalizzate e analizzatori per EMS, log di database e latenza.
 
 In qualità di amministratore di Workload Factory, puoi controllare come queste funzionalità usano l'AI nella pagina delle impostazioni AI.
 
@@ -44,11 +44,11 @@ NetApp-managed Bedrock (consigliata):: Utilizza un servizio AWS Bedrock gestito 
 Bedrock gestito dal cliente:: Utilizza la tua configurazione AWS Bedrock.
 +
 --
-* Per ottenere risultati ottimali, NetApp consiglia di utilizzare Anthropic Claude Sonnet 4.5 o 4.6 con la configurazione Amazon Bedrock
+* Per ottenere risultati ottimali, NetApp consiglia di utilizzare il modello Anthropic Claude Sonnet più recente con la tua configurazione Amazon Bedrock
 
 
 --
-Funzionalità GenAI disattivate:: Disattiva tutte le funzionalità di IA. Gli utenti non possono più usare Ask Me, l'AI Agent, gli analizzatori, le dashboard personalizzate, il costruttore di regole o altri strumenti basati sull'IA.
+Funzionalità GenAI disattivate:: Disattiva tutte le funzionalità basate sull'IA. Gli utenti non possono più utilizzare "Ask Me", l'AI Agent, gli analizzatori, le dashboard personalizzate, le regole personalizzate o altri strumenti basati sull'IA.
 
 
 
