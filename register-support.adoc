@@ -7,7 +7,7 @@ summary: Prima di poter aprire una richiesta di assistenza con il supporto tecni
 = Registrati per ricevere supporto con NetApp Console
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -94,7 +94,7 @@ Se sei nuovo su NetApp e non hai un account NSS, segui ogni passaggio qui sotto.
 . Nell'angolo in alto a destra della Console, seleziona l'icona Guida e seleziona *Supporto*.
 . Trova il numero di serie del tuo ID account nella pagina di registrazione del supporto.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-serial-number.png["Uno screenshot del menu Help in cui Support è la prima opzione elencata"]
+image:screenshot-serial-number.png["Uno screenshot del menu Help in cui Support è la prima opzione elencata"]
 
 . Vai su  https://register.netapp.com["Sito di registrazione al supporto di NetApp"^] e seleziona *Non sono un cliente NetApp registrato*.
 . Compila i campi obbligatori (quelli con un asterisco rosso).
@@ -149,7 +149,7 @@ Queste credenziali NSS sono associate al tuo ID account Console specifico. Gli u
 .Passaggi
 . Nell'angolo in alto a destra della Console, seleziona l'icona Guida e seleziona *Supporto*.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-help-support.png["Uno screenshot del menu Help in cui Support è la prima opzione elencata"]
+image:screenshot-help-support.png["Uno screenshot del menu Help in cui Support è la prima opzione elencata"]
 
 . Seleziona *Gestione NSS > Aggiungi account NSS*.
 . Quando richiesto, seleziona *Continua* per essere reindirizzato a una pagina di accesso Microsoft.
@@ -174,9 +174,9 @@ Lo stesso vale se hai già account NSS a livello cliente e provi ad aggiungere u
 
 ** Dopo un accesso riuscito, NetApp memorizzerà il nome utente NSS.
 +
-Si tratta di un ID generato dal sistema che corrisponde al tuo indirizzo email. Nella pagina *Gestione NSS*, puoi visualizzare il tuo indirizzo email dal image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["Un'icona composta da tre punti orizzontali"] menu.
+Si tratta di un ID generato dal sistema che corrisponde al tuo indirizzo email. Nella pagina *Gestione NSS*, puoi visualizzare il tuo indirizzo email dal image:icon-nss-menu.png["Un'icona composta da tre punti orizzontali"] menu.
 
-** Se dovessi mai aver bisogno di aggiornare i token delle tue credenziali di accesso, c'è anche un'opzione *Aggiorna credenziali* nel menu image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-nss-menu.png["Un'icona composta da tre punti orizzontali"].
+** Se dovessi mai aver bisogno di aggiornare i token delle tue credenziali di accesso, c'è anche un'opzione *Aggiorna credenziali* nel menu image:icon-nss-menu.png["Un'icona composta da tre punti orizzontali"].
 +
 Utilizzando questa opzione, ti verrà richiesto di effettuare nuovamente l'accesso. Tieni presente che il token per questi account scade dopo 90 giorni. Riceverai una notifica per avvisarti di questo.
 
