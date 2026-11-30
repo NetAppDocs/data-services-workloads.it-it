@@ -1,0 +1,22 @@
+= Miglioramenti di Google Cloud NetApp Volumes
+:allow-uri-read: 
+
+
+
+
+[[google-cloud-netapp-volumes-enhancements]]
+=== Miglioramenti di Google Cloud NetApp Volumes
+
+Questi miglioramenti supportano la creazione di volumi.
+
+
+
+==== Crea un volume su un pool di storage Flex Unified
+
+Puoi creare un volume in un pool di storage Ready Flex Unified ONTAP da Volumes Explorer. In questo modo puoi configurare lo storage senza usare ONTAP CLI o REST API.
+
+Scegli l'accesso ai file o l'accesso ai blocchi. L'accesso ai blocchi non è disponibile se i volumi di grandi dimensioni sono abilitati per il pool di storage.
+
+La creazione del volume continua anche dopo aver lasciato la pagina. Se la creazione non riesce, l'errore viene visualizzato in Tracker.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html["Scopri come creare un volume"]
