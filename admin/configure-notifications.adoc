@@ -199,10 +199,4 @@ Workload Factory invia notifiche per i seguenti eventi:
 
 
 | Ritardo di replica | La replicazione sta richiedendo più tempo del previsto. | Replica | Critico | Storage generale | FSx for ONTAP file system 
-
-
-| Creazione dashboard personalizzato riuscita | La tua dashboard personalizzata è stata creata correttamente ed è pronta per essere visualizzata. | Cruscotti personalizzati | Successo | Storage generale | Account Workload Factory 
-
-
-| Creazione dashboard personalizzata non riuscita | Workload Factory non è riuscita a creare la tua dashboard personalizzata. Prova a creare di nuovo la dashboard. | Cruscotti personalizzati | Errore | Storage generale | Account Workload Factory 
 |===
