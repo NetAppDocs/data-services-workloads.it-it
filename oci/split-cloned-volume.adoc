@@ -1,0 +1,46 @@
+---
+sidebar: sidebar 
+permalink: oci/split-cloned-volume.html 
+keywords: split clone volume, split cloned volume, flexclone, flexvol volume, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 'Separa un NetApp Storage Service OCI FlexVol volume clonato dal volume d"origine in NetApp Workload Factory per rendere il clone un normale FlexVol volume di lettura/scrittura.' 
+---
+= Dividi un volume OCI NetApp Storage Service clonato in NetApp Workload Factory
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Separa un volume di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) FlexVol clonato dal volume d'origine per rendere il clone un normale volume FlexVol di lettura/scrittura in NetApp Workload Factory.
+
+I dati sono accessibili sul clone e sul volume d'origine durante lo split. Il processo di split aggiorna solo i metadati e richiede attività di I/O minime. Non viene copiato alcun blocco di dati.
+
+.Informazioni su questa attività
+Le seguenti condizioni si applicano all'operazione clone split:
+
+* Non puoi creare nuove istantanee del FlexClone volume durante l'operazione di suddivisione.
+* Non puoi separare un volume FlexClone dal volume d'origine se il volume FlexClone appartiene a una relazione di protezione dei dati.
+* Se porti offline il volume FlexClone durante la divisione, l'operazione di divisione viene sospesa. Quando riporti online il volume FlexClone, l'operazione di divisione riprende.
+* Dopo la divisione, sia il volume FlexVol d'origine che il clone richiedono l'intera allocazione di spazio determinata dalle rispettive garanzie di volume.
+* Dopo aver separato un volume FlexClone dal suo volume d'origine, non puoi più riunirli.
+
+
+.Prima di iniziare
+Prima di suddividere un volume clonato, devi soddisfare questi requisiti:
+
+* Devi link:add-credentials-oci.html["concedere le credenziali con la policy di autorizzazione _operations and remediation_"^] in Workload Factory.
+* Per eseguire il clone split di un volume clonato, devi associare un collegamento. link:create-link.html["Scopri come associare un collegamento esistente o creare e associare un nuovo collegamento"^]. Dopo aver associato il collegamento, torna a questa procedura.
+* Il volume FlexClone deve essere online quando inizia l'operazione di suddivisione.
+* Il volume d'origine deve essere online affinché lo split riesca.
+
+
+.Passaggi
+. Accedi al link:https://console.netapp.com["NetApp Console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger serve per passare a Workloads, la voce di menu di Workload Factory"], *Carichi di lavoro* > *Esplora volumi* > *OCI NetApp Storage Service*.
+. Seleziona il menu Azioni del volume clonato da suddividere.
+. Seleziona *Data protection actions*, quindi *Split cloned volume*.
+. Nella finestra di dialogo "Split volume", conferma la divisione.
+
+
+.Risultato
+Il volume clonato viene separato dal volume d'origine e appare in Esplora volumi come un normale volume FlexVol.

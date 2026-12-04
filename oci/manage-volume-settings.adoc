@@ -1,0 +1,64 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-volume-settings.html 
+keywords: volume tags, edit volume tags, storage efficiency, set storage efficiency, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 'Modifica i tag dei volumi e imposta l"efficienza dello storage per i volumi di OCI NetApp Storage Service in NetApp Workload Factory.' 
+---
+= Gestisci le impostazioni del volume di OCI NetApp Storage Service in NetApp Workload Factory
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Personalizza le impostazioni dei volumi di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per adattarle alle esigenze della tua organizzazione. Puoi modificare i tag dei volumi per categorizzare le risorse e impostare l'efficienza dello storage per ottimizzare lo spazio e ridurre i costi.
+
+Devi link:add-credentials-oci.html["concedere le credenziali con la policy di autorizzazione _operations and remediation_"^] in Workload Factory per completare queste attività.
+
+
+
+[[manage-volume-tags]]
+== Gestisci i tag di volume
+
+I tag possono aiutarti a categorizzare le tue risorse. Puoi aggiungere, modificare e rimuovere i tag dei volumi in qualsiasi momento per i volumi OCI NSS in NetApp Workload Factory.
+
+.Passaggi
+. Accedi al link:https://console.netapp.com["NetApp Console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger serve per passare a Workloads, la voce di menu di Workload Factory"], *Carichi di lavoro* > *Esplora volumi* > *OCI NetApp Storage Service*.
+. Seleziona il menu Azioni relativo al volume di cui desideri modificare i tag.
+. Seleziona *Azioni di base*, quindi *Gestisci tag del volume*.
+. Nella pagina Gestisci tag del volume, puoi aggiungere, modificare o rimuovere i tag.
+. Seleziona *Applica*.
+
+
+
+
+[[set-volume-storage-efficiency]]
+== Imposta l'efficienza di storage del volume
+
+Attiva o disattiva l'efficienza dello storage dopo aver creato un volume.
+
+La funzionalità di efficienza dello storage include deduplicazione, compressione dei dati e compaction per ottenere un risparmio di spazio ottimale su un volume FlexVol. La deduplicazione elimina i blocchi di dati duplicati. La compressione dei dati comprime i blocchi di dati per ridurre la quantità di storage fisico richiesta. La compaction memorizza più dati in meno spazio per aumentare l'efficienza dello storage.
+
+Se al momento della creazione di un volume hai scelto di non abilitare l'efficienza dello storage, puoi attivare questa impostazione in qualsiasi momento per ottenere potenziali risparmi di spazio e costi.
+
+I volumi utilizzano thin provisioning indipendentemente dal fatto che tu abiliti o disabiliti l'efficienza dello storage.
+
+.Passaggi
+. Accedi al link:https://console.netapp.com["NetApp Console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger serve per passare a Workloads, la voce di menu di Workload Factory"], *Carichi di lavoro* > *Esplora volumi* > *OCI NetApp Storage Service*.
+. Seleziona il menu Azioni per il volume di cui desideri aggiornare l'impostazione di efficienza dello storage.
+. Seleziona *Azioni avanzate*, quindi *Imposta efficienza dello storage*.
+. Scegli se abilitare o disabilitare l'efficienza di storage del volume.
+. Seleziona *Applica* per salvare la modifica.
+
+
+
+
+[[related-information]]
+== Informazioni correlate
+
+* link:create-volume.html["Creare un volume OCI NSS"]
+* link:manage-volume-capacity.html["Gestire la capacità del volume OCI NSS"]
+* link:change-tiering-policy.html["Modifica la politica di tiering di un volume OCI NSS"]
+

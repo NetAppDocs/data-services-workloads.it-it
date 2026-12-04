@@ -1,0 +1,55 @@
+---
+sidebar: sidebar 
+permalink: oci/change-tiering-policy.html 
+keywords: tiering policy, change tier, change tiering policy, data tiering, capacity pool, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: Modifica la policy di tiering di un volume OCI NetApp Storage Service in NetApp Workload Factory per spostare i dati tra il tier di storage SSD dalle performance elevate e il tier di storage del pool di capacità. 
+---
+= Modifica la policy di tiering del volume di OCI NetApp Storage Service in Workload Factory
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+In NetApp Workload Factory, puoi modificare la policy di tiering di un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) per spostare automaticamente i dati dal tier di storage primario dalle performance elevate al tier di storage del pool di capacità secondario.
+
+.Informazioni su questa attività
+Puoi modificare il criterio di tiering di un volume in qualsiasi momento. Il criterio di tiering è definito per ciascun volume.
+
+Decidere dove archiviare i tuoi dati influisce sul risparmio sui costi.
+
+OCI NSS prevede due livelli per l'archiviazione dei dati relativi ai volumi:
+
+* *tier di storage SSD*: Questo tier di storage primario è destinato ai dati a cui accedi più frequentemente, noti anche come dati _hot_. L'archiviazione dei dati nel tier di storage primario è più costosa rispetto al tier di storage secondario.
+* *Tier di storage del pool di capacità*: questo tier di storage secondario è destinato ai dati archiviati o ai dati a cui si accede raramente, noti anche come dati _cold_.
+
+
+.Prima di iniziare
+* Devi link:add-credentials-oci.html["concedere le credenziali con la policy di autorizzazione _operations and remediation_"^] in Workload Factory.
+* Esamina le policy di tiering disponibili prima di modificare la policy di tiering.
++
+** *Bilanciato (Automatico)*: la policy di tiering predefinita quando crei un volume nell'interfaccia utente. Mantiene i dati a cui accedi frequentemente nel tier di storage SSD e sposta i dati a cui accedi raramente e gli Snapshot nel tier di storage del capacity pool al termine del periodo di raffreddamento. Consigliato per carichi di lavoro primari generici.
+** *Ottimizzato in termini di costi (Tutti)*: sposta tutti gli snapshot e i dati nel tier di storage del pool di capacità. Consigliato per destinazioni secondarie.
+** *Ottimizzato per le prestazioni (solo Snapshot)*: i tier trasferiscono solo i dati snapshot nel tier di storage del capacity pool. Consigliato per carichi di lavoro a bassa latenza come i database mission-critical.
+** *None*: mantiene i dati del volume nel tier di storage SSD, impedendone lo spostamento nel tier di storage del capacity pool.
+
+
+
+
+Alcune politiche di tiering prevedono un periodo di raffreddamento minimo che definisce il tempo, o _giorni di raffreddamento_, durante il quale i dati utente in un volume devono rimanere inattivi affinché siano considerati "freddi" e spostati nel tier di storage del pool di capacità. Il periodo di raffreddamento inizia quando i dati vengono scritti sul disco.
+
+.Passaggi
+. Accedi al link:https://console.netapp.com["NetApp Console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger serve per passare a Workloads, la voce di menu di Workload Factory"], *Carichi di lavoro* > *Esplora volumi* > *OCI NetApp Storage Service*.
+. Seleziona il menu Azioni per il volume di cui desideri modificare il criterio di tiering.
+. Seleziona *Azioni avanzate*, quindi *Modifica policy di tiering*.
+. Nella pagina Modifica criterio di tiering, copia il criterio di tiering del volume di origine oppure seleziona uno dei seguenti criteri di tiering:
++
+** *Bilanciato (Auto)*: Inserisci il numero di giorni di raffreddamento.
+** *Ottimizzato per i costi (Tutti)*
+** *Ottimizzato per le prestazioni (solo Snapshot)*: Inserisci il numero di giorni di raffreddamento.
+** *Nessuno*
+
+
+. Seleziona *Applica*.
+

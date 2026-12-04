@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: oci/permissions-oci.html 
 keywords: Oracle Cloud Infrastructure NetApp Storage Service,oci nss, permissions, actions 
-summary: Per utilizzare le funzionalità e i servizi di NetApp Workload Factory, devi fornire le autorizzazioni necessarie affinché Workload Factory possa eseguire operazioni nel tuo ambiente cloud. 
+summary: Esamina le autorizzazioni di Oracle Cloud Infrastructure NetApp Storage Service e le policy IAM cross-tenancy di cui NetApp Workload Factory ha bisogno per accedere alle risorse nel tuo tenant OCI. 
 ---
 = Autorizzazioni di OCI NetApp Storage Service per NetApp Workload Factory
 :hardbreaks:
@@ -14,14 +14,14 @@ summary: Per utilizzare le funzionalità e i servizi di NetApp Workload Factory,
 
 
 [role="lead"]
-Esamina le autorizzazioni necessarie per gestire le risorse di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) con NetApp Workload Factory.
+Esamina le policy IAM e le autorizzazioni che NetApp Workload Factory richiede per gestire le risorse di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) nel tuo tenant. Usa queste informazioni per creare la policy tra tenant che concede a Workload Factory l'accesso.
 
 
 
 [[how-workload-factory-uses-oci-netapp-storage-service-permissions]]
 == Come Workload Factory utilizza le autorizzazioni di OCI NetApp Storage Service
 
-Quando crei una policy cross-tenancy che ammette l'identità di Workload Factory nella tua tenancy, Workload Factory chiama le API OCI usando tale identità NetApp e OCI verifica ogni richiesta in base alle autorizzazioni che hai concesso.
+Quando crei una policy cross-tenancy che ammette l'identità di Workload Factory nel tuo tenancy, Workload Factory chiama le API OCI usando tale identità NetApp. OCI verifica ogni richiesta in base alle autorizzazioni che hai concesso.
 
 Non condividi le password degli utenti o le chiavi API. L'accesso esiste solo finché la tua policy è in vigore.
 
@@ -30,7 +30,7 @@ Non condividi le password degli utenti o le chiavi API. L'accesso esiste solo fi
 [[cross-tenancy-trust]]
 == Trust tra tenancy
 
-NetApp gestisce il `workload-factory-OCI-SN` gruppo in un tenant OCI di proprietà di NetApp. Stabilisci una policy tra tenancy nel compartimento root della tenancy che concede a questo gruppo un insieme ristretto ed esplicito di autorizzazioni nella tua tenancy. Ogni chiamata API OCI viene valutata in base a questo contratto per ogni richiesta; puoi verificarlo e revocarlo in qualsiasi momento.
+NetApp gestisce il `workload-factory-OCI-SN` gruppo in una tenancy OCI di proprietà di NetApp. Definisci una policy cross-tenancy nel compartimento root della tenancy che concede a questo gruppo un insieme ristretto ed esplicito di autorizzazioni nella tua tenancy. OCI valuta ogni chiamata API in base a questa policy. Puoi verificare e revocare la policy in qualsiasi momento.
 
 
 
@@ -39,7 +39,7 @@ NetApp gestisce il `workload-factory-OCI-SN` gruppo in un tenant OCI di propriet
 
 La tenancy predefinita per OCI NSS è il compartimento root della tua tenancy OCI.
 
-Facoltativamente, quando ti serve il privilegio minimo, puoi sostituire "in tenancy" con "in compartment" <name> su ogni riga.
+Facoltativamente, per applicare il principio del privilegio minimo, sostituisci "in tenancy" con "in compartment <name>" in ogni riga del criterio.
 
 
 
@@ -48,11 +48,12 @@ Facoltativamente, quando ti serve il privilegio minimo, puoi sostituire "in tena
 
 Workload Factory accede alla tua tenancy di Oracle Cloud Infrastructure (OCI) solo dopo che hai aggiunto una policy cross-tenancy che consente il servizio Workload Factory.
 
-Crea questa policy nel compartimento root della tua tenancy. La policy elenca le autorizzazioni esatte che Workload Factory è autorizzato a utilizzare. Ogni richiesta API viene verificata rispetto a essa. Puoi controllare la policy in OCI Console e revocarla in qualsiasi momento per interrompere l'accesso.
+Crea questa policy nel compartimento root della tua tenancy. La policy elenca le autorizzazioni esatte che Workload Factory può usare e OCI verifica ogni richiesta API in base a essa. Puoi rivedere la policy in OCI Console e revocarla in qualsiasi momento per interrompere l'accesso.
 
-È disponibile la seguente policy di autorizzazione.
+Sono disponibili le seguenti politiche di autorizzazione:
 
 * *Visualizza, pianifica e analizza*: visualizza le risorse di OCI NetApp Storage Service, scopri lo stato di salute del sistema, ottieni l'analisi well-architected per i tuoi sistemi ed esplora le opportunità di risparmio.
+* *Operazioni e risoluzione dei problemi*: Esegui attività operative come regolare la capacità del sistema storage e risolvere i problemi delle configurazioni del tuo sistema storage.
 
 
 Visualizza i criteri richiesti:
@@ -83,4 +84,50 @@ Admit group NetAppOpsWF of tenancy NetAppWF to read netapp-work-request in tenan
 ----
 --
 =====
+====
+Esamina ciascuna autorizzazione, il suo scopo e la policy di autorizzazione che la include.
+
+.Tabella delle autorizzazioni per OCI NetApp Storage Service
+[%collapsible]
+====
+[cols="2, 2, 1"]
+|===
+| Scopo | Permesso | Policy di autorizzazione 
+
+
+| Visualizza i dettagli della tenancy | ispeziona le tenancy | Visualizza, pianifica e analizza 
+
+
+| Visualizza i compartimenti | compartimenti di lettura | Visualizza, pianifica e analizza 
+
+
+| Visualizza le istanze di calcolo | leggere la famiglia di istanze | Visualizza, pianifica e analizza 
+
+
+| Visualizza le metriche delle risorse di storage | metriche di lettura | Visualizza, pianifica e analizza 
+
+
+| Leggi il contenuto del log | leggi log-content | Visualizza, pianifica e analizza 
+
+
+| Usa le risorse di rete | usa virtual-network-family | Visualizza, pianifica e analizza 
+
+
+| Visualizza le risorse file storage | leggi la famiglia di file | Visualizza, pianifica e analizza 
+
+
+| Gestire la funzione di collegamento | gestisci functions-family | Visualizza, pianifica e analizza 
+
+
+| Visualizza i gruppi di log | leggere i log-groups | Visualizza, pianifica e analizza 
+
+
+| Visualizza i pool di storage | read netapp-storage-pool | Visualizza, pianifica e analizza 
+
+
+| Visualizza le VM di storage | lettura netapp-svm | Visualizza, pianifica e analizza 
+
+
+| Visualizza le richieste di lavoro | leggi netapp-work-request | Visualizza, pianifica e analizza 
+|===
 ====

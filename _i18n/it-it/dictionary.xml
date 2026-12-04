@@ -5797,15 +5797,6 @@
   <block id="b0a258495ff7914159ee31c5bc308ce5" category="summary">Aggiungi le credenziali di Oracle Cloud Infrastructure (OCI) in modo che Workload Factory disponga delle autorizzazioni necessarie per distribuire e gestire le risorse cloud nei tuoi account OCI.</block>
   <block id="31a458e3ebcad8e83df396cb94b7e137" category="doc">Aggiungi le credenziali di Oracle Cloud Infrastructure a NetApp Workload Factory</block>
   <block id="e7b94797ac71ef44aef1582145e285b0" category="inline-link-macro">Autorizzazioni per OCI NetApp Storage Service</block>
-  <block id="2ac5e27aa659e4bf9a1caa592caf72df" category="paragraph"><block ref="2ac5e27aa659e4bf9a1caa592caf72df" category="inline-link-macro-rx"></block></block>
-  <block id="fb482696563c35334245d920f1b1c76b" category="paragraph">Dalla pagina Credenziali puoi aggiungere le credenziali a un account Workload Factory esistente. In questo modo, Workload Factory disporrà delle autorizzazioni necessarie per gestire risorse e processi all'interno del tuo ambiente cloud.</block>
-  <block id="9dc13218df3cac1aff8552e9b4c051ed" category="paragraph">Ti serviranno le credenziali per accedere al tuo account Oracle Cloud Infrastructure.</block>
-  <block id="9d9d9dc7d502134500ba6efdf77757ab" category="list-text">Nella pagina Aggiungi credenziali di Oracle Cloud Infrastructure NetApp Storage Service, procedi come segue:</block>
-  <block id="154220d11fd66b2592d7fb4c49df9839" category="list-text">In _Configurazione autorizzazioni_, seleziona le autorizzazioni appropriate per le credenziali di Oracle Cloud Infrastructure NetApp Storage Service. Le autorizzazioni *View, plan, and analyze* sono quelle predefinite. Questa policy di autorizzazioni ti consente di visualizzare i pool di storage OCI NSS, conoscere lo stato di salute del sistema, ottenere l'analisi well-architected per i tuoi sistemi ed esplorare i risparmi.</block>
-  <block id="2ec7c2575beed1a67cf642a7c24870cf" category="list-text">Segui i passaggi manuali forniti utilizzando Oracle Cloud Console per completare la configurazione delle autorizzazioni per le credenziali OCI NSS.</block>
-  <block id="0a6de9bf31358fdbcf705a45e96ae224" category="list-text">Nella sezione _Nome credenziali_, inserisci il nome che desideri utilizzare per queste credenziali e inserisci l'OCID del tenant.</block>
-  <block id="972a4029114d68490913b274f8c460d5" category="inline-link-macro">Guida rapida per Oracle Cloud Infrastructure NetApp Storage Service in NetApp Workload Factory.</block>
-  <block id="ed071a2a6bb30f3fd333150f6dbfd208" category="paragraph"><block ref="ed071a2a6bb30f3fd333150f6dbfd208" category="inline-link-macro-rx"></block></block>
   <block id="7bbace75db44b717b0ce9f5f916ea177" category="doc">Crea o individua i sistemi Oracle Cloud Infrastructure NetApp Storage Service in NetApp Console</block>
   <block id="8080238bef7e394ebde429d0b0350f39" category="paragraph">Scopri i sistemi Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) e gestisci volumi e servizi dati aggiuntivi da NetApp Console.</block>
   <block id="426e924adb2bfc6580aff49868fd2947" category="paragraph">Inserisci le credenziali per il tuo ambiente OCI NSS in Workload Factory.</block>
@@ -5910,36 +5901,25 @@
   <block id="060a6c935387a5244206b2aca9540019" category="inline-link-macro">Richiedi assistenza per OCI NSS per Workload Factory</block>
   <block id="c77109f36057da14691d73bb00700a9f" category="paragraph">Per domande generali su Workload Factory o sulle applicazioni e i servizi di Workload Factory, consulta <block ref="982c40246f3e2a64d985c0989e01ce4c" category="inline-link-macro-rx"></block>.</block>
   <block id="00a742d7710bd99f985ff51bd5422d29" category="doc">Autorizzazioni di OCI NetApp Storage Service per NetApp Workload Factory</block>
-  <block id="ab89fa5d95ec9e98e1b3ddd7508350bb" category="paragraph">Esamina le autorizzazioni necessarie per gestire le risorse di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) con NetApp Workload Factory.</block>
   <block id="f131485bbd792d42b78dbe86e4dcb3b9" category="section-title">Come Workload Factory utilizza le autorizzazioni di OCI NetApp Storage Service</block>
-  <block id="52faafb6f135df7f5949c2310a2248a4" category="paragraph">Quando crei una policy cross-tenancy che ammette l'identità di Workload Factory nella tua tenancy, Workload Factory chiama le API OCI usando tale identità NetApp e OCI verifica ogni richiesta in base alle autorizzazioni che hai concesso.</block>
   <block id="2c69f5ac12d6b3540f4b24adcb2d9f64" category="paragraph">Non condividi le password degli utenti o le chiavi API. L'accesso esiste solo finché la tua policy è in vigore.</block>
   <block id="c149d01ce32f7700a9007390460f7136" category="section-title">Trust tra tenancy</block>
-  <block id="9e4c70f5ee944fa757cdabd88ee54368" category="paragraph">NetApp gestisce il<block ref="f63a6c03aa486b2bcf7020e121191309" prefix=" " category="inline-code"></block> gruppo in un tenant OCI di proprietà di NetApp. Stabilisci una policy tra tenancy nel compartimento root della tenancy che concede a questo gruppo un insieme ristretto ed esplicito di autorizzazioni nella tua tenancy. Ogni chiamata API OCI viene valutata in base a questo contratto per ogni richiesta; puoi verificarlo e revocarlo in qualsiasi momento.</block>
   <block id="9f1bb665162d1ac47439a073242e87ca" category="section-title">Tenancy di OCI NetApp Storage Service</block>
   <block id="b7c8db3c1f60fd0774858394d52c037b" category="paragraph">La tenancy predefinita per OCI NSS è il compartimento root della tua tenancy OCI.</block>
-  <block id="01178c486e98991e9df217b213ed7721" category="paragraph">Facoltativamente, quando ti serve il privilegio minimo, puoi sostituire "in tenancy" con "in compartment" &lt;name&gt; su ogni riga.</block>
   <block id="61e42791721725c6e13fd64dedf2ad87" category="section-title">Politiche IAM per OCI NSS</block>
   <block id="213eaa02929f208b73900695b654219e" category="paragraph">Workload Factory accede alla tua tenancy di Oracle Cloud Infrastructure (OCI) solo dopo che hai aggiunto una policy cross-tenancy che consente il servizio Workload Factory.</block>
-  <block id="ece4fafc75ea75910b5407986e50c348" category="paragraph">Crea questa policy nel compartimento root della tua tenancy. La policy elenca le autorizzazioni esatte che Workload Factory è autorizzato a utilizzare. Ogni richiesta API viene verificata rispetto a essa. Puoi controllare la policy in OCI Console e revocarla in qualsiasi momento per interrompere l'accesso.</block>
-  <block id="64f17942cb23b1510ac99c4142cc9fae" category="paragraph">È disponibile la seguente policy di autorizzazione.</block>
   <block id="489ede7575f6c80f3e425ffe64965d18" category="list-text">*Visualizza, pianifica e analizza*: visualizza le risorse di OCI NetApp Storage Service, scopri lo stato di salute del sistema, ottieni l'analisi well-architected per i tuoi sistemi ed esplora le opportunità di risparmio.</block>
   <block id="30e6fb36b1d97dc198b1ca8cb6e1cbab" category="paragraph">Visualizza i criteri richiesti:</block>
   <block id="c982909176b868920ed1a1175d54dd9d" category="example-title">Policy di autorizzazione per OCI NetApp Storage Service</block>
   <block id="56131bea98479c82718c6993319a2a3c" category="open-title">Visualizza, pianifica e analizza</block>
-  <block id="725c8e070733286a961496456a1e7e7a" category="summary">Puoi iniziare a utilizzare Oracle Cloud Infrastructure NetApp Storage Service in NetApp Workload Factory in pochi semplici passaggi.</block>
-  <block id="e7eedef49aec1304d7b6e635357cf103" category="doc">Quick start per Oracle Cloud Infrastructure NetApp Storage Service in NetApp Workload Factory</block>
-  <block id="4921b955e2ee790fb36dea7d888abc3d" category="paragraph">Inizia a utilizzare Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) aggiungendo credenziali e autorizzazioni, creando un collegamento se necessario e creando o individuando un sistema storage.</block>
   <block id="51e2ade1c8d95d7f0f67d863179b93df" category="inline-link-macro">Aggiungi le credenziali a un account</block>
   <block id="290a812b6a2763487fb9805ae3edcc9f" category="inline-link-macro">vista, pianificazione e analisi</block>
   <block id="728a221143ba043fd0f57efb7223a156" category="paragraph">Seleziona il criterio di autorizzazione predefinito <block ref="5ac42561767f3951cc6f464c1ccfc0f3" category="inline-link-macro-rx"></block>.</block>
   <block id="34fa64212b217b9064088a993c30cfe4" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> Crea un collegamento</block>
-  <block id="d84904d78ae424f99e87f871ad0cd2e5" category="paragraph">Questo passaggio è facoltativo. Per eseguire alcune attività di gestione dalla NetApp Console, ti serve un link a NetApp Workload Factory. Un _link_ sfrutta OCI Functions per creare una relazione di trust e connettività con i tuoi sistemi OCI NSS.</block>
   <block id="9c9615ca6e0af9502cc98059b81bef58" category="inline-link-macro">Scopri quando è necessario un agente o un collegamento di Console per la gestione di OCI NSS</block>
   <block id="dd8cbb1778b58968648f91f77dd40363" category="list-text"><block ref="dd8cbb1778b58968648f91f77dd40363" category="inline-link-macro-rx"></block></block>
   <block id="3e4d9afeda63d9c23b77fdd72a5bbbc8" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block> Scopri o aggiungi un sistema OCI NetApp Storage Service</block>
   <block id="004e66ed3b49ff2f32e5be45bdea53ba" category="inline-link-macro">Scopri come individuare un sistema storage OCI NSS</block>
-  <block id="0803d39cc5426db4ef3948a0fa42d6a0" category="paragraph">In Workload Factory, scoprirai un pool di storage per iniziare a gestire le tue risorse OCI NSS. Nella <block ref="7532dfde8c533672ea63a5b546224a97" category="inline-link-macro-rx"></block>, seleziona *Storage*, poi *Management* e quindi *Discoverable systems*. <block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>.</block>
   <block id="f1c17e494ae8da9060768e6d7c375371" category="paragraph">Con un pool di storage nel tuo inventario di storage, puoi iniziare a gestire le tue risorse OCI NSS.</block>
   <block id="df3d826b639dd614f0fae940d9ebee78" category="summary">Prima di poter aprire una richiesta di assistenza con il supporto tecnico NetApp, devi aggiungere un account NetApp Support Site alla NetApp Console e poi registrarti per il supporto.</block>
   <block id="277894237bef57e14299dc8b3b8b5f13" category="doc">Registrati per ricevere supporto con NetApp Console</block>
@@ -6239,8 +6219,6 @@
   <block id="ba1aed8913644f1ebd2b60ecd5599879" category="sidebar">Migliora le configurazioni del pool di storage</block>
   <block id="4303f753570e8fba32aea57b86a4b9f9" category="sidebar">Scopri di più su OCI NetApp Storage Service</block>
   <block id="bb370c709a02cc6f44a0d37080532202" category="sidebar">Aggiungi credenziali OCI</block>
-  <block id="ccdeac304ef31fcb495610251fd74313" category="sidebar">Scopri i sistemi di storage OCI</block>
-  <block id="46ecf5db136059b8b4861ab4f9d3fa2c" category="sidebar">Connettiti a un sistema di storage OCI</block>
   <block id="86068ac7e84ebb6bfbc5a670487b48ed" category="sidebar">Riferimento alle autorizzazioni per OCI NetApp Storage Service</block>
   <block id="32b4eab38fa52d3797017237d916e169" category="sidebar">Crea e gestisci workload ben progettati</block>
   <block id="2e0c4c64c2671f5575eb184e577dcdae" category="sidebar">Monitora le operazioni con Tracker</block>
@@ -6255,7 +6233,6 @@
   <block id="733ae60890dc5503303e1f5780ac5c9b" category="sidebar">Usa Codebox per generare il codice</block>
   <block id="4ab00ae468588a563b956d814954695d" category="sidebar">Usa CloudShell</block>
   <block id="25f033e226552b2f5ae002edb8e5fd2f" category="sidebar">Rimuovi le credenziali</block>
-  <block id="24974380365a2e3e3af1d901b4f56526" category="paragraph"><block ref="8e78b98d3ec3e8310cb1961b36d417e0" category="inline-link-macro-rx"></block>. Ciò include la selezione delle funzionalità del carico di lavoro e la creazione delle policy IAM per le autorizzazioni richieste.</block>
   <block id="309e95695e9929bae28088a2259c1445" category="paragraph">Puoi configurare le notifiche di Workload Factory usando NetApp Console.</block>
   <block id="4ecef83a6c0c3ac1ae349c42700f3f4d" category="paragraph">Ecco le opzioni di notifica disponibili: * *Notifiche*: configura Workload Factory per inviare notifiche che vengono visualizzate sotto l'icona della campana in NetApp Console. * *Email*: abilita le notifiche email in NetApp Console per ricevere notifiche a qualsiasi indirizzo email associato all'account senza richiedere la configurazione di Amazon SNS. * *Amazon SNS*: configura Workload Factory per inviare notifiche a un topic Amazon SNS.</block>
   <block id="3dba14348891216cbb525a2715282a3a" category="paragraph">Dopo aver configurato NetApp Console per inviare notifiche a un argomento, segui le<block ref="88c7b6108316e02c36e39863bedc2019" category="inline-link-rx"></block> nella documentazione di Amazon SNS per iscriverti all'argomento e ricevere così le notifiche da Workload Factory.</block>
@@ -6967,7 +6944,6 @@
   <block id="ed39d7e152de2ada740ccd3a78afc0bb" category="list-text">Nella dashboard well-architected del sistema OCI NSS, in Configurazioni, seleziona la configurazione che non si applica al tuo ambiente.</block>
   <block id="8b253c1d4259c21c8314fc85adcb31d6" category="section-title">01 novembre 2026</block>
   <block id="b6109a32079ec6b1674d08deef3b061a" category="sidebar">Analisi della configurazione per il servizio di storage OCI NetApp</block>
-  <block id="ccffb8af48fec4f0b06bcd53e8686fea" category="sidebar">Migliora le configurazioni di OCI NetApp Storage Service</block>
   <block id="a2e83c1dd25f125287b17739cb38fd88" category="paragraph">La capacità del tier di storage SSD non deve superare l'80% di utilizzo. Il superamento di questa soglia potrebbe influire sulle operazioni di lettura e scrittura dei dati nel tier di storage del capacity pool e ridurre il throughput del tuo file system. Quando la capacità si esaurisce, i volumi di dati diventano di sola lettura. Anche i servizi che tentano di scrivere nuovi dati non riescono più a farlo.</block>
   <block id="1e1ba6e3e89c5c46a8b08f6bb7ca5b1e" category="paragraph">Per iniziare, invia un'e-mail a ng-CyberVault@netapp.com.</block>
   <block id="377ba154ccba26a0c8629b61ddb6ed8e" category="doc">Proteggi i dati di OCI NetApp Storage Service con un cyber vault</block>
@@ -6975,7 +6951,6 @@
   <block id="1d36752b389e26db7ea175cfa8c55520" category="paragraph">OCI NetApp Storage Service è supportato come origine e destinazione per un cyber vault.</block>
   <block id="aef8b94004154212084538bcd066fcd4" category="sidebar">Autorizzazioni per FSx per ONTAP</block>
   <block id="84dd6c967c118d2d788a5e553796a8d0" category="sidebar">Usa OCI NetApp Storage Service in Workload Factory</block>
-  <block id="ce58205871372f591193549c18437f34" category="sidebar">Gestisci le risorse di OCI NetApp Storage Service</block>
   <block id="07cf94dbd86831dbe155ce2ae452142d" category="paragraph"><block ref="07cf94dbd86831dbe155ce2ae452142d" category="inline-link-macro-rx"></block></block>
   <block id="9f67b96a0ca41faa533cd001e1dfb1b1" category="paragraph"><block ref="9f67b96a0ca41faa533cd001e1dfb1b1" category="inline-link-macro-rx"></block></block>
   <block id="4581a492524b9d4a93455495044ffad0" category="paragraph"><block ref="4581a492524b9d4a93455495044ffad0" category="inline-link-macro-rx"></block></block>
@@ -7215,7 +7190,6 @@
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">Se dovessi mai aver bisogno di aggiornare i token delle tue credenziali di accesso, c'è anche un'opzione *Aggiorna credenziali* nel menu <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block>.</block>
   <block id="07c9285469e0d412a015459c6b074028" category="paragraph">Questi miglioramenti supportano la creazione di volumi.</block>
   <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Crea un volume su un pool di storage Flex Unified</block>
-  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">Puoi creare un volume in un pool di storage Ready Flex Unified ONTAP da Volumes Explorer. In questo modo puoi configurare lo storage senza usare ONTAP CLI o REST API.</block>
   <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">Scegli l'accesso ai file o l'accesso ai blocchi. L'accesso ai blocchi non è disponibile se i volumi di grandi dimensioni sono abilitati per il pool di storage.</block>
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">La creazione del volume continua anche dopo aver lasciato la pagina. Se la creazione non riesce, l'errore viene visualizzato in Tracker.</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
@@ -7246,7 +7220,6 @@
   <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*Stile del volume*: consiglia volumi FlexVol per i dati, i log e i volumi condivisi di SAP HANA.</block>
   <block id="d875632931b9181d397027c5144052d9" category="list-text">*Dimensione massima di trasferimento TCP NFS*: ti consigliamo di impostare la dimensione massima di trasferimento TCP NFS su 262144 nelle VM di storage che servono SAP HANA.</block>
   <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*Posizionamento nella sottorete*: ti consigliamo di distribuire l'istanza EC2 che esegue SAP HANA nella stessa sottorete del file system che contiene i volumi SAP HANA.</block>
-  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*Snapshot coerenti con l'applicazione*: si consiglia di proteggere i volumi di dati SAP HANA con SnapCenter plug-in per SAP HANA o con gli Snapshot dei dati SAP HANA.</block>
   <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*Tiering dei dati freddi*: consiglia la policy di tiering "None" per i volumi di dati, log e condivisi di SAP HANA, in modo che i dati attivi del database rimangano su uno storage dalle performance elevate.</block>
   <block id="ca101be566f8341257f265f448aad86e" category="section-title">Nuove raccomandazioni per i carichi di lavoro Kubernetes nell'analisi Well-Architected</block>
   <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory ora include le seguenti configurazioni Kubernetes nell'analisi well-architected per i file system FSx for ONTAP:</block>
@@ -7257,7 +7230,6 @@
   <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*Conteggio dei volumi*: ti consigliamo di ridurre il numero di volumi su un file system prima che raggiunga il limite di volumi, in modo che Kubernetes possa creare nuovi volumi persistenti una volta raggiunto il limite.</block>
   <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*Margine di capacità del volume*: per i volumi che supportano i volumi persistenti di Kubernetes, è consigliabile espandere la richiesta di volume persistente o utilizzare una _Autogrow Policy_ di Trident anziché ridimensionare il volume. La soglia dell'80% rimane invariata.</block>
   <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">Scopri di più sulle best practice consigliate per i tuoi file system FSx per ONTAP.</block>
-  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Miglioramenti di Google Cloud NetApp Volumes</block>
   <block id="fe76b84307ab401a94c085daf29d2b48" category="paragraph">Per gli ambienti di database, utilizza snapshot coerenti con l'applicazione con NetApp SnapCenter per creare snapshot accurati e affidabili dei dati del tuo volume in uno specifico momento nel tempo. Questo ti aiuta a mantenere le tue applicazioni sempre operative e i tuoi dati protetti. SnapCenter semplifica i backup e ti aiuta a ripristinare i dati in modo rapido e corretto, riducendo i tempi di inattività e proteggendo i tuoi carichi di lavoro più importanti. Proteggi i volumi di dati SAP HANA con snapshot coerenti con l'applicazione, utilizzando il plug-in SnapCenter per SAP HANA o gli snapshot dei dati SAP HANA.</block>
   <block id="71221204af18fb469d7174f96adb6d13" category="list-text">*Implementazione in una singola zona di disponibilità*</block>
   <block id="887a8f9cf3ffb3653885eda92ecd40ac" category="paragraph">Posiziona i volumi di dati e di log di SAP HANA su un file system Single-AZ. La distribuzione della zona di disponibilità viene definita dal file system che ospita il volume.</block>
@@ -7290,4 +7262,341 @@
   <block id="e189c333962545340642fba6bd3149c2" category="paragraph">Crea volumi separati per i dati, i log e l'area condivisa di SAP HANA.<block ref="07f171ac303b8ba0315395f16787cbcd" prefix=" " category="inline-code"></block> e<block ref="e0f3b24325a23b181dd85df97e9bff05" prefix=" " category="inline-code"></block> richiedono ciascuno un proprio volume.<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block> e<block ref="ff0c9bc404603e49b1b7a997946668c1" prefix=" " category="inline-code"></block> possono condividere un volume.</block>
   <block id="5dfa35dc1dc2cbd9769017d0250a31d9" category="list-text">*Posizionamento della sottorete*</block>
   <block id="cbb311b75b82ef4c8b96d795258fbed1" category="paragraph">Distribuisci l'istanza EC2 che esegue SAP HANA nella stessa sottorete del file system che contiene il volume (la sottorete preferita del file system).</block>
+  <block id="8b61aefca4adb19728c3941192fc8751" category="list-text">*Snapshot coerenti con l'applicazione*: ti consigliamo di proteggere i volumi di dati SAP HANA con il plug-in per SAP HANA di SnapCenter o con gli snapshot dei dati di SAP HANA.</block>
+  <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
+  <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">Puoi creare un volume in un pool di storage Ready Flex Unified ONTAP da Volumes Explorer per configurare lo storage senza usare ONTAP CLI o REST API di ONTAP.</block>
+  <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">Sono disponibili i seguenti miglioramenti per OCI NetApp Storage Service.</block>
+  <block id="c6878699c99ea623e1ac0c9f1cccccb1" category="section-title">Crea una VM di storage per un pool di storage OCI NSS</block>
+  <block id="b5a2ba70fec927d41da504c1a1b94fa2" category="paragraph">Ora puoi creare una VM di storage per un pool di storage OCI NSS dalla relativa pagina della risorsa in Workload Factory. Inserisci un nome, una password per l'<block ref="6173aa5206484b5224450952747c7148" prefix=" " category="inline-code"></block>utente, lo stile di sicurezza del volume root e, facoltativamente, aggiungi tag. Se Workload Factory ha creato l'utente ONTAP di sola lettura per il pool di storage, crea anche l'utente di sola lettura per la nuova VM di storage. Questa attività richiede credenziali con la policy di autorizzazione _Creation and deletion_.</block>
+  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">Scopri come creare una VM di storage</block>
+  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
+  <block id="d1b7b3559a87769b452b33f8081d1d48" category="section-title">Gestisci i tag del pool di storage OCI NSS</block>
+  <block id="1a0b3a7cd5fe5690d41ef9ddb3e30f0d" category="paragraph">Ora puoi aggiungere, modificare e rimuovere i tag per un pool di storage OCI NSS dall'Inventario per aiutarti a categorizzare le tue risorse. Questa operazione richiede credenziali con il criterio di autorizzazione _Operations and remediation_.</block>
+  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">Scopri come gestire i tag dei pool di storage</block>
+  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
+  <block id="285aa347cdfcfef9fbe6a32ea31dc8a0" category="section-title">Regola la capacità SSD per un pool di storage OCI NSS</block>
+  <block id="3229385b5b16476d500d55bb3f1faa29" category="paragraph">Ora puoi aumentare manualmente la capacità di storage SSD di un pool di storage OCI NSS quando l'utilizzo supera la tua soglia, oppure ridurla per risparmiare quando non hai più bisogno di questa capacità. Questa operazione richiede credenziali con la policy di autorizzazione _Operations and remediation_.</block>
+  <block id="dcbb4ab71981bd3d5731bf28b78aef20" category="inline-link-macro">Scopri come regolare la capacità del pool di storage</block>
+  <block id="8f109fb033a4cee81f43fd01b0632aad" category="paragraph"><block ref="8f109fb033a4cee81f43fd01b0632aad" category="inline-link-macro-rx"></block></block>
+  <block id="6e8ef2300071dcb26790eb7a0a5b34e0" category="section-title">Gestione automatica degli inode per i pool di storage OCI NSS</block>
+  <block id="e4749fd037f25272125ed70aa49f986f" category="paragraph">Ora puoi lasciare che Workload Factory gestisca automaticamente gli inode dei tuoi volumi, così non devi monitorarli manualmente. Workload Factory esegue la scansione del pool di storage ogni 30 minuti. La gestione automatica degli inode aumenta il numero di inode (file) per volume fino al limite consentito, in base alla soglia di avviso, all'aumento della soglia e all'aumento incrementale che imposti.</block>
+  <block id="2237c48bb016f9ba75d5770e91ec6c4e" category="paragraph">Questa funzionalità richiede un collegamento e credenziali con il criterio di autorizzazione _Operations and remediation_.</block>
+  <block id="93c331f8f93d3d1cbb29d68c56226852" category="inline-link-macro">Scopri come abilitare la gestione automatica degli inode</block>
+  <block id="d98bd023d542c45e8f32da54e35be53c" category="paragraph"><block ref="d98bd023d542c45e8f32da54e35be53c" category="inline-link-macro-rx"></block></block>
+  <block id="120337e726f740d154cd27ef461cb86d" category="section-title">Crea, visualizza ed elimina i volumi OCI NSS</block>
+  <block id="6afe7dde9c88adcd029c2beb46f9c463" category="paragraph">Ora puoi creare, visualizzare ed eliminare i volumi OCI NSS da Volumes explorer in Workload Factory. Quando crei un volume, puoi scegliere la storage VM, lo stile del volume, le dimensioni e l'accesso ai file (NFS, SMB/CIFS o entrambi) oppure l'accesso a blocchi (iSCSI) e impostare l'efficienza dello storage, la policy di Snapshot e la policy di tiering. Puoi aprire un volume per visualizzarne i dettagli e copiare il comando di mount per montare il volume su un client NFS o come CIFS share. Per creare ed eliminare volumi sono necessarie credenziali con la policy di autorizzazione _Creation and deletion_.</block>
+  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
+  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">Scopri come visualizzare i dettagli del volume</block>
+  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
+  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">Scopri come visualizzare il comando mount</block>
+  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
+  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">Scopri come eliminare un volume</block>
+  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
+  <block id="62057409a56a93a8da19607fa9b0cf4f" category="section-title">Gestisci le impostazioni e la capacità del volume OCI NSS</block>
+  <block id="96e2eb3b4b5377a35140d78085fd028a" category="paragraph">Ora puoi gestire le seguenti impostazioni per i volumi OCI NSS dal Volumes explorer. Queste operazioni richiedono credenziali con la policy di autorizzazione _Operations and remediation_.</block>
+  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*Impostazioni del volume*: modifica il carico di lavoro, gestisci i punti di montaggio (percorsi di giunzione), modifica i tag del volume e attiva o disattiva l'efficienza dello storage.</block>
+  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*Capacità del volume*: aumenta o diminuisci la dimensione allocata di un volume oppure attiva l'aumento automatico del volume per espanderlo fino a una dimensione massima.</block>
+  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*policy di Snapshot*: assegna una policy di Snapshot a un volume o rimuovila.</block>
+  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*Policy di tiering*: modifica la policy di tiering che sposta i dati tra il tier di storage SSD e il tier di storage del capacity pool.</block>
+  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*policy di esportazione NFS*: controlla quali client NFS possono accedere a un volume e quale livello di accesso hanno.</block>
+  <block id="d44f340d404def9855371ff243666f02" category="list-text">*share SMB/CIFS*: crea, modifica ed elimina le share SMB/CIFS e controlla quali utenti e gruppi possono accedervi.</block>
+  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">Scopri come gestire le impostazioni del volume</block>
+  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
+  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">Scopri come gestire la capacità del volume</block>
+  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
+  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">Scopri come assegnare una policy di Snapshot</block>
+  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
+  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">Scopri come modificare la policy di tiering</block>
+  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
+  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">Scopri come gestire la policy di esportazione NFS</block>
+  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
+  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">Scopri come gestire le share SMB/CIFS</block>
+  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
+  <block id="595240e9f1d5741613bd8960c3c06ef8" category="section-title">Clona i volumi OCI NSS e dividi i cloni</block>
+  <block id="0537da1ebe0bdd6ef2203a0072f6e2b6" category="paragraph">Ora puoi clonare un volume OCI NSS per crearne una copia di lettura/scrittura per i test, senza dare agli utenti accesso ai dati di produzione. Quando vuoi che il clone diventi un volume indipendente, separalo dal volume d'origine. La clonazione richiede credenziali con la policy di autorizzazione _Creation and deletion_.</block>
+  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">Scopri come clonare un volume</block>
+  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
+  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">Scopri come dividere un volume clonato</block>
+  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
+  <block id="de09c1cb76147b9489ad4fcc5c3c964a" category="summary">Ottieni il comando di montaggio per i volumi di OCI NetApp Storage Service in NetApp Workload Factory, in modo da poter montare i volumi su client NFS e SMB/CIFS.</block>
+  <block id="aaa707fde627f462b7a6d08d09edaea2" category="doc">Accedi ai dati del volume del servizio di storage OCI NetApp</block>
+  <block id="77b6fc7b15c832c2a4c2259a3e3bd7f8" category="paragraph">Ottieni il comando di montaggio per un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory, in modo da poter montare il volume sui client NFS o come share SMB/CIFS.</block>
+  <block id="fcb3a8089b81806388b6a4564a866c34" category="section-title">Ottieni il comando mount per un volume</block>
+  <block id="af3da03db123af865db7405c9c657651" category="paragraph">Ottieni il comando di montaggio per un volume per montarlo come SMB/CIFS share o su un client NFS.</block>
+  <block id="b1626e3d7aff34a980be4d322cd0c823" category="list-text">Nella finestra di dialogo del comando Mount, seleziona *Copia* per copiare il comando per il punto di montaggio NFS o per la SMB/CIFS share. Inserirai il comando copiato nel terminale.</block>
+  <block id="51cd519191d7fe0106ba20845d088bcc" category="paragraph">Aggiungi le credenziali di Oracle Cloud Infrastructure (OCI) in modo che NetApp Workload Factory disponga delle autorizzazioni necessarie per distribuire e gestire le risorse OCI NetApp Storage Service nella tua tenancy.</block>
+  <block id="1b060de08ac18ffb7f70e07726cb7e69" category="paragraph">Scopri di più sulle autorizzazioni richieste per ciascuna policy di autorizzazione nel <block ref="38a945c438be68ca941a3b99c3bfafc5" category="inline-link-macro-rx"></block>.</block>
+  <block id="9cdef767143181de6a0e7d935b04d958" category="paragraph">Puoi aggiungere le credenziali OCI a un account Workload Factory esistente dalla pagina Credentials. Le credenziali forniscono a Workload Factory le autorizzazioni necessarie per gestire risorse e processi nel tuo ambiente Oracle Cloud Infrastructure.</block>
+  <block id="aa07b7a378791d43f5cd3146c5037692" category="paragraph">Aggiungi le credenziali manualmente. Puoi aggiungere più di un set di credenziali OCI a Workload Factory, ad esempio un set con autorizzazioni di sola lettura e un altro con autorizzazioni operative. Ogni set di credenziali include una policy di autorizzazione e una policy cross-tenancy nella tua tenancy OCI.</block>
+  <block id="ea0a3c488aeb838d78bf3836c5d0734f" category="paragraph">L'aggiunta delle credenziali si articola in tre fasi:</block>
+  <block id="bf8587453c6a712653d6d1b0a93954ff" category="list-text">Passaggio 1: Seleziona la policy di autorizzazione e copia le istruzioni della policy OCI IAM da Workload Factory.</block>
+  <block id="e9845d46c57d273f236cbef22f34aa14" category="list-text">Passaggio 2: crea la policy cross-tenancy in Oracle Cloud Console.</block>
+  <block id="b0fb1e2f3c387f36b09d6b33e1ce723d" category="list-text">Passaggio 3: in Workload Factory, inserisci un nome e il Tenancy OCID, quindi aggiungi le credenziali.</block>
+  <block id="8c3b123ebdd2ccc0f68805a64cd95e64" category="paragraph">Hai bisogno di credenziali per accedere al tuo account Oracle Cloud Infrastructure con l'autorizzazione a creare policy nel compartimento root della tenancy.</block>
+  <block id="b403ab283f4df05608d6f869b5289e09" category="paragraph">Aggiungi le credenziali OCI in modo che Workload Factory possa accedere alle risorse OCI NSS nella tua tenancy. Ogni set di credenziali include una policy di autorizzazione e una policy cross-tenancy nella tua tenancy OCI.</block>
+  <block id="85c06e5735df58ffa6169e6eaf3b2557" category="section-title">Passaggio 1: Seleziona la policy di autorizzazione e copia le dichiarazioni della policy</block>
+  <block id="bc39b52328a5417729d46a4f31562567" category="paragraph">Seleziona la policy di autorizzazione per queste credenziali, quindi copia le istruzioni della policy OCI IAM generate da Workload Factory.</block>
+  <block id="7add2c6575785225d27520ac8261bfbe" category="list-text">Seleziona il menu <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>, *Workloads* &gt; *Administration* &gt; *Credentials*.</block>
+  <block id="03728d2741f9d2350c9c88a1e86c3af5" category="list-text">Nella pagina Aggiungi credenziali di Oracle Cloud Infrastructure NetApp Storage Service, completa ogni sezione in _Configurazione delle autorizzazioni_.</block>
+  <block id="b54501752a49082d312a8493035d343c" category="list-text">In _Configurazione autorizzazioni_, seleziona la policy di autorizzazione per le credenziali. *Visualizza, pianifica e analizza* è l'impostazione predefinita.</block>
+  <block id="2003f91bfb502ae1e437a9610fb98e7d" category="list-text">*Visualizza, pianifica e analizza*: Visualizza i pool di storage OCI NSS, scopri lo stato di salute del sistema, ottieni l'analisi well-architected per i tuoi sistemi ed esplora le possibilità di risparmio.</block>
+  <block id="445b93ca15a53480dcb1a88907d1bf9c" category="list-text">*Operazioni e interventi correttivi*: aggiorna volumi, pool di storage e backup, ridimensiona risorse come la capacità SSD e gli inode, gestisci i tag e risolvi i problemi relativi alle configurazioni del tuo sistema storage.</block>
+  <block id="4506d42fd8b0bb9d02c0a2b46412780c" category="paragraph">Potrai modificare la policy di autorizzazione in un secondo momento, quindi seleziona la policy necessaria per le attività che vuoi svolgere al momento.</block>
+  <block id="b4254c2937f424ce5c714fc62cf69fc5" category="list-text">Copia le istruzioni della policy OCI IAM generate da Workload Factory per la policy selezionata.</block>
+  <block id="8f283542fc4f9b42d4c05011ade10896" category="section-title">Passaggio 2: Crea la policy cross-tenancy</block>
+  <block id="5ef2a1c48370ea4a5d33f5407e5b16fb" category="paragraph">In Oracle Cloud Console, crea la policy cross-tenancy che ammette l'identità di Workload Factory nella tua tenancy con le autorizzazioni che hai selezionato.</block>
+  <block id="d9eed6967090b2dbc7df148e7f735acd" category="list-text">Apri un'altra finestra del browser ed effettua l'accesso a Oracle Cloud Console.</block>
+  <block id="b0a4ff3543af6d91f52c09dddf01a35c" category="list-text">Dal menu, seleziona *Identità e sicurezza* &gt; *Criteri* &gt; *Crea criterio*.</block>
+  <block id="bfcdaa71e1acd22402e1d2fef4730b4a" category="list-text">Inserisci un nome e una descrizione per la policy.</block>
+  <block id="eb993f1296c31458ed85f0920eea32f8" category="list-text">Seleziona *Show manual editor*.</block>
+  <block id="4746d0a38f7d706bd0d119df772c523f" category="list-text">Incolla le dichiarazioni di policy che hai copiato nel passaggio 1, quindi seleziona *Crea*.</block>
+  <block id="5dd5dda5f5cd045103fc00ebcc1e28d8" category="inline-link-macro">Scopri di più sul trust cross-tenancy</block>
+  <block id="b1d36b9b8f511c878a15990c8739ec8c" category="paragraph">Facoltativamente, per il principio del privilegio minimo, sostituisci<block ref="d594bbd8d6f5c737783a8e2ad4df564c" prefix=" " category="inline-code"></block> con<block ref="bdafaa95e53e38f5df7312e48cbf46a9" prefix=" " category="inline-code"></block> in ogni riga. <block ref="19cf9aece85ec2a6a2137bc767eb6587" category="inline-link-macro-rx"></block>.</block>
+  <block id="66f093aaaea4528fee3e11a8709bee3c" category="paragraph">In Workload Factory, inserisci un nome per le credenziali e il tuo Tenancy OCID.</block>
+  <block id="999b5b88850a7940f598408962bf97cd" category="list-text">Dalla pagina Add credentials in Workload Factory, in *Credentials name*, inserisci il nome che vuoi usare per queste credenziali.</block>
+  <block id="614e88b981ec313be84f5e041dee53fe" category="list-text">Inserisci l'OCID della tenancy.</block>
+  <block id="e1eb383782f3dd5d89ec0df4a20935d4" category="paragraph">Le credenziali vengono visualizzate nella pagina Credentials con le policy di autorizzazione che concedono.</block>
+  <block id="5e76525d21217472a1f4e088849712be" category="paragraph">Potrai rinominare o rimuovere le credenziali in seguito.</block>
+  <block id="2a939e914d8ec7fb7112ca774d1b906c" category="summary">Modifica la policy di tiering di un volume OCI NetApp Storage Service in NetApp Workload Factory per spostare i dati tra il tier di storage SSD dalle performance elevate e il tier di storage del pool di capacità.</block>
+  <block id="4ec52d2a228297b4a5b42ba633c4a3df" category="doc">Modifica la policy di tiering del volume di OCI NetApp Storage Service in Workload Factory</block>
+  <block id="f799e75359ca8a336f1059bcc86c5644" category="paragraph">In NetApp Workload Factory, puoi modificare la policy di tiering di un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) per spostare automaticamente i dati dal tier di storage primario dalle performance elevate al tier di storage del pool di capacità secondario.</block>
+  <block id="c86bd0fa2ec1aeb4c67dd53f4d345c26" category="paragraph">OCI NSS prevede due livelli per l'archiviazione dei dati relativi ai volumi:</block>
+  <block id="ba90e9845463a0b9302fe17d5ffd8815" category="list-text">Devi <block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block> in Workload Factory.</block>
+  <block id="0e66b58ce70099a05df3eef3947bd33a" category="list-text">*Bilanciato (Automatico)*: la policy di tiering predefinita quando crei un volume nell'interfaccia utente. Mantiene i dati a cui accedi frequentemente nel tier di storage SSD e sposta i dati a cui accedi raramente e gli Snapshot nel tier di storage del capacity pool al termine del periodo di raffreddamento. Consigliato per carichi di lavoro primari generici.</block>
+  <block id="e170c8ba62fe4158b0178d35f9f30670" category="list-text">Seleziona il menu <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>, *Carichi di lavoro* &gt; *Esplora volumi* &gt; *OCI NetApp Storage Service*.</block>
+  <block id="f9dfd6d3f276f90429f70ecfd37c194f" category="list-text">Seleziona il menu Azioni per il volume di cui desideri modificare il criterio di tiering.</block>
+  <block id="8b518898ab654494806b2656471d1899" category="list-text">Nella pagina Modifica criterio di tiering, copia il criterio di tiering del volume di origine oppure seleziona uno dei seguenti criteri di tiering:</block>
+  <block id="b889aacf851262893eae70af2226513e" category="summary">Clona un volume di OCI NetApp Storage Service in NetApp Workload Factory per creare una copia di lettura/scrittura del volume originale a scopo di test.</block>
+  <block id="e76127b35d0d5e8737707e8fc0e3df9d" category="doc">Clona un volume di OCI Storage Service in NetApp Workload Factory di NetApp</block>
+  <block id="03b1df378ee7ead7c6a5bccf09a67787" category="paragraph">Clona un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per creare una copia in lettura/scrittura del volume originale a scopo di test.</block>
+  <block id="e2e42508b67b16064c8e27ecc20a05a5" category="paragraph">La clonazione dei volumi utilizza la tecnologia FlexClone.</block>
+  <block id="e8b6ba352fc3c7d592b7261b7cb4e574" category="paragraph">La clonazione di un volume crea un volume scrivibile con riferimenti agli Snapshot del volume d'origine. La creazione del clone avviene in pochi secondi. I dati clonati non risiedono sul volume clone, bensì sul volume d'origine. Qualsiasi nuovo dato scritto sul volume dopo la creazione del clone risiede sul clone stesso.</block>
+  <block id="df4d2e22431911548ef1445502787071" category="paragraph">Affinché un volume clonato contenga tutti i dati del volume d'origine e tutti i nuovi dati aggiunti al clone dopo la creazione, devi <block ref="ffcd2dc25b4c2d14b4a79b6644efc1a6" category="inline-link-macro-rx"></block> dal volume d'origine. Inoltre, non puoi eliminare un volume d'origine se ha un clone. Dividi il clone prima di eliminare il volume d'origine.</block>
+  <block id="060ea884b67ce9bf97100338044f049e" category="inline-link-macro">Concedi le credenziali con la policy di autorizzazione _creazione ed eliminazione_</block>
+  <block id="c2afb58242a2208b149d20f9550e87ba" category="paragraph">Devi <block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block> in Workload Factory.</block>
+  <block id="8eebc9149994b9e6051df444322602d4" category="paragraph">Il clone del volume viene visualizzato in Volumes explorer.</block>
+  <block id="6d9ad4dfd44a9001027774d6259b4dbd" category="summary">Crea una macchina virtuale di storage (SVM) per un pool di storage di Oracle Cloud Infrastructure NetApp Storage Service per fornire servizi di storage e dati per i tuoi carichi di lavoro in NetApp Workload Factory.</block>
+  <block id="bf13b2c521672de4ae7dbb18eb794a06" category="doc">Crea una VM di storage per un pool di storage OCI NetApp Storage Service</block>
+  <block id="014e86313031db2cc00541fcb9bd07d3" category="paragraph">Crea una macchina virtuale di storage (SVM) per un pool di storage Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) per offrire ai tuoi workload accesso virtuale allo storage e ai servizi dati in NetApp Workload Factory.</block>
+  <block id="81d9771d675ebdeaab662046692be657" category="paragraph">Le VM di storage sono file server isolati che puoi usare per accedere ai dati di ciascun workload in Workload Factory Storage. Ogni VM di storage dispone di credenziali amministrative proprie ed endpoint per amministrare e accedere ai dati.</block>
+  <block id="ece44b8c1518386557df711d789ea373" category="paragraph">I client e le workstation accedono ai dati in OCI NSS montando un volume, una CIFS/SMB share o una LUN iSCSI ospitata da una storage VM tramite l'endpoint della storage VM (indirizzo IP).</block>
+  <block id="44c3010f3b9332a95ba0168d1fd88fb2" category="list-text">Devi <block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block> in Workload Factory per completare questa attività.</block>
+  <block id="6796916110b9b7405b7b1d46bd6f9ac0" category="paragraph">Puoi creare una VM di storage dalla console di Workload Factory. Puoi anche utilizzare l'API REST disponibile in Codebox per automatizzare la creazione della VM di storage. <block ref="44329893349c078b002a9faaed1054b8" category="inline-link-macro-rx"></block>.</block>
+  <block id="869a6ec50315a0c790cd05b475b1fa2f" category="list-text">Seleziona il menu delle azioni del pool di storage per cui vuoi creare una VM di storage, quindi seleziona *Manage*.</block>
+  <block id="6f44b2ccbbe7f032a6c22dcaf6d1a8fa" category="list-text">In Storage VMs, seleziona *Create storage VM*.</block>
+  <block id="614209067716f6f08a27168a0d1ed745" category="list-text">*Compartimento*: Seleziona l'ID del compartimento in cui creare la VM di storage.</block>
+  <block id="1184cfc0754650be934cbf59b5f86c74" category="list-text">*Tag*: Facoltativamente, puoi aggiungere fino a 10 tag alla VM di storage.</block>
+  <block id="758927799d1226878931978b5201bdde" category="inline-link-macro">Gestisci le impostazioni di sistema di OCI NetApp Storage Service</block>
+  <block id="2e16348fb03c62bacc45337c9281bc36" category="list-text"><block ref="2e16348fb03c62bacc45337c9281bc36" category="inline-link-macro-rx"></block></block>
+  <block id="38a945c438be68ca941a3b99c3bfafc5" category="list-text"><block ref="38a945c438be68ca941a3b99c3bfafc5" category="inline-link-macro-rx"></block></block>
+  <block id="a3f03db4e6f345bd9de8f17bf80b4be1" category="summary">Dopo aver individuato un pool di storage OCI NetApp Storage Service, crea volumi in NetApp Workload Factory per raggruppare i tuoi dati e controllare come i client vi accedono.</block>
+  <block id="915d8183ae23811435ef596129f39f47" category="doc">Crea un volume OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="c4d76b44ee588d830e6d73296c4777a0" category="paragraph">Dopo aver individuato un pool di storage Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS), crea volumi in NetApp Workload Factory come risorse virtuali per raggruppare i tuoi dati.</block>
+  <block id="f33b13b1a65357fd0512dfce254e0332" category="paragraph">I volumi OCI NSS raggruppano virtualmente i dati, determinano come vengono archiviati e definiscono il tipo di accesso ai tuoi dati. I dati archiviati in un volume occupano principalmente storage SSD. A seconda della policy di tiering del volume, i dati potrebbero occupare anche storage del capacity pool. Imposti le dimensioni di un volume quando lo crei e puoi modificarle in seguito.</block>
+  <block id="ef73cdb46c5b7b96368c2e7e2dbe28d9" category="list-text">Devi disporre di un pool di storage OCI NSS nella console di Workload Factory. <block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>.</block>
+  <block id="ac8cf31165901c8d0ac10e195a672560" category="list-text">Devi disporre di una storage VM. <block ref="5a964b6115e60ca235986a7da9720422" category="inline-link-macro-rx"></block>.</block>
+  <block id="52f45c885acab56803914b3cbf381b44" category="list-text">Per configurare l'accesso al volume, devi associare un collegamento. <block ref="e9af2ce98076e9a8dd007f2845e4e70f" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa procedura.</block>
+  <block id="3e033fe41cd2e71e1e69fae456a2f4b6" category="list-text">Devi configurare l'accesso per il protocollo selezionato: SMB/CIFS, NFS o iSCSI.</block>
+  <block id="68f249297861f44282060c3ecadc3f17" category="paragraph">Puoi creare un volume dalla console di Workload Factory. Puoi anche utilizzare l'API REST in Codebox per automatizzare la creazione del volume. <block ref="9fabe4d5b0b8fefd83053a64bf35fe66" category="inline-link-macro-rx"></block>.</block>
+  <block id="64dd60718532de67079010caf6362765" category="list-text">Nella pagina Crea volume, nella sezione Dettagli generali, fornisci le seguenti informazioni:</block>
+  <block id="8bf6ca7d9de725072da67ede262a373d" category="list-text">*Dettagli del pool di storage*:</block>
+  <block id="05e6b7f4766595e7b9a6f29e47b0ca61" category="list-text">*Tenancy*: Seleziona la tenancy in cui creare il volume.</block>
+  <block id="7ecaead340d3951cbf9ceb3c9ddfa519" category="list-text">*Regione*: Seleziona la regione in cui creare il volume.</block>
+  <block id="b476f733cb40dfec6bc5599c2d843edc" category="list-text">*Nome del pool di storage*: Seleziona il pool di storage in cui creare il volume.</block>
+  <block id="053bff57e71d1bbf4a209e16c908e61a" category="list-text">*Dettagli sul volume*:</block>
+  <block id="3cbf64febffc002b1d6fab389a8e5800" category="list-text">*Nome della VM di storage*: Seleziona la VM di storage che ospiterà il volume.</block>
+  <block id="3ee7e2c4fda466978939543cab722eb7" category="list-text">Un _FlexVol volume_ è un tipo di storage logico in ONTAP che consente di gestire i dati. Lo stile di volume FlexVol è selezionato per impostazione predefinita.</block>
+  <block id="e63fff31ce7eab0d38d55cc086e0cc0a" category="list-text">Un _volume FlexGroup_ è un container NAS scale-out che offre prestazioni elevate insieme a distribuzione del carico automatica e scalabilità. È composto da diversi volumi membri (componenti) che condividono il traffico in modo trasparente.</block>
+  <block id="5049b0d26d6c5ad9069777818ed06a39" category="list-text">*policy di Snapshot*: Seleziona la policy di Snapshot per specificare la frequenza e la conservazione degli Snapshot. Per visualizzare le policy snapshot esistenti, devi <block ref="c7c147db9eb1877617032fe940467990" category="inline-link-macro-rx"></block>.</block>
+  <block id="d994115f35dd63ead30c43812e715e49" category="list-text">In Configurazione avanzata, inserisci i seguenti dettagli. I campi in questa sezione variano in base allo stile di volume che selezioni.</block>
+  <block id="77e995ea535ad78daca6508ac827effd" category="list-text">*Percorso di giunzione*: inserisci la posizione nello spazio dei nomi della VM di storage in cui è montato il volume. Il percorso di giunzione predefinito è<block ref="efef91582c9b0099c391a47d56e741d2" prefix=" " category="inline-code"></block>.</block>
+  <block id="49b4b425304046b066c9b84e869cb440" category="list-text">*Numero di costituenti*: Solo per volumi FlexGroup. Inserisci il numero di costituenti per aggregato.</block>
+  <block id="71184afdb91b9a3bf6c922d2a8e20c56" category="inline-link-macro">Visualizza i dettagli del volume OCI NSS</block>
+  <block id="e65ca8d2ed34c7da9367d270217241b6" category="list-text"><block ref="e65ca8d2ed34c7da9367d270217241b6" category="inline-link-macro-rx"></block></block>
+  <block id="bb5b05d46ead7ec3c8635e8940c54e2e" category="inline-link-macro">Gestire la capacità del volume OCI NSS</block>
+  <block id="7d5cc005f50a7ed233614b6a30c830ef" category="list-text"><block ref="7d5cc005f50a7ed233614b6a30c830ef" category="inline-link-macro-rx"></block></block>
+  <block id="7abb8d336e1a9bd2611b6e5b835777ab" category="inline-link-macro">Gestisci le impostazioni del volume OCI NSS</block>
+  <block id="fd06bdc764d95b9c856ba7e4271ce749" category="list-text"><block ref="fd06bdc764d95b9c856ba7e4271ce749" category="inline-link-macro-rx"></block></block>
+  <block id="9dd96887cba0e3c4129daf59af09d638" category="inline-link-macro">Elimina un volume OCI NSS</block>
+  <block id="9abd60856080b616d0eecf66e764b6e5" category="list-text"><block ref="9abd60856080b616d0eecf66e764b6e5" category="inline-link-macro-rx"></block></block>
+  <block id="7e3e0e13d9a81ad02222e369dea832c8" category="summary">Elimina un volume non necessario da un pool di storage di OCI NetApp Storage Service in NetApp Workload Factory dopo aver rimosso le relative relazioni di replica e aver suddiviso i cloni.</block>
+  <block id="efb12f746d0306a35655ed6e7852b251" category="doc">Elimina un volume di OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="df8ab6222e90009b03947945c8780fd0" category="paragraph">Elimina un volume che non ti serve più da un pool di storage Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in Workload Factory per liberare spazio. Questa operazione è irreversibile.</block>
+  <block id="aecfdbc3513eed9e37d7619797c0dc5a" category="paragraph">Tutti gli Snapshot locali del volume vengono eliminati definitivamente quando elimini il volume.</block>
+  <block id="7c01fa92dfc8af27b66b72aa398db76e" category="paragraph">Ti consigliamo di eliminare tutte le relazioni di replica esistenti per questo volume prima di eliminarlo, per evitare di interrompere le relazioni.</block>
+  <block id="d0c80555ee1e4fc3e373b5b5cd70200b" category="paragraph">I volumi che contengono file immutabili e Snapshot non possono essere eliminati finché il periodo di conservazione non termina.</block>
+  <block id="598ce47fade79ccefe9b88bdd25ae97a" category="paragraph">I volumi d'origine che contengono cloni non possono essere eliminati finché non vengono eliminati tutti i cloni.</block>
+  <block id="cf8a7a3f854d69176b07df67911f266c" category="paragraph">Completa le seguenti operazioni prima di eliminare un volume:</block>
+  <block id="2be8f8ad4198de7f949f9c751ea74e57" category="list-text">Credenziali: devi essere <block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block> in Workload Factory.</block>
+  <block id="f51096f5fc1278f9249e67147080924e" category="list-text">Relazioni di replica: prima di eliminare il volume, elimina tutte le relazioni di replica esistenti per esso, in modo che non rimangano relazioni interrotte.</block>
+  <block id="5902c0b59b10e65acc6dfb627dde30fc" category="inline-link-macro">Dividi il clone</block>
+  <block id="e283d98e204e819578ce4f2b025d4222" category="list-text">Cloni: non puoi eliminare un volume d'origine se ha un clone. Per prima cosa, <block ref="8c68996d2cdd2a276bd1bb5efd0621bd" category="inline-link-macro-rx"></block> dal volume d'origine.</block>
+  <block id="d322353b2fa4b25bc3416cd2f9e6f335" category="list-text">Seleziona *Azioni di base*, quindi *Elimina volume*.</block>
+  <block id="2feaab6393c8223cab7182677c781be6" category="list-text">Esamina le informazioni relative all'eliminazione del volume e seleziona *Continua*.</block>
+  <block id="8aff4bf38ea34d17aaf6d3f06dcd6d45" category="list-text">Digita "delete" per eliminare il volume.</block>
+  <block id="1cc691c1185f9926b87e8c3464505aba" category="paragraph">Workload Factory elimina il volume e lo rimuove da Volumes explorer.</block>
+  <block id="846687e79cdfa39e01f28043eb641d67" category="summary">Crea, modifica o elimina una CIFS share SMB/CIFS per un volume di OCI NetApp Storage Service in NetApp Workload Factory e controlla quali utenti e gruppi possono accedervi.</block>
+  <block id="6a82a686c802e1236d9061d415676be7" category="doc">Gestisci la CIFS share per un volume OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="21f62d2c54c1efff9983a5f5f5f735cc" category="paragraph">Crea, modifica o elimina una CIFS share per un volume di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory. Controlla quali utenti e gruppi possono accedere alla share e il livello di autorizzazioni di cui dispongono.</block>
+  <block id="59e1624082494a885f361738505b1f3f" category="list-text">Per gestire le condivisioni SMB/CIFS, devi associare un collegamento. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa procedura.</block>
+  <block id="2493d3df23b2b79edf89ae713bc52d5c" category="admonition">Per creare share SMB/CIFS è necessario un server CIFS.</block>
+  <block id="c82ac0bfe649a06e82519fc1221347b2" category="list-text">Seleziona il menu Azioni del volume per cui vuoi creare la condivisione SMB/CIFS.</block>
+  <block id="bd0bb9e1f27dd4b7307048bde2d94870" category="list-text">*Autorizzazioni*: Seleziona Controllo completo, Lettura/Scrittura, Lettura o Nessun accesso, quindi inserisci gli utenti o i gruppi separati da un punto e virgola ( ; ). Utenti e gruppi fanno distinzione tra maiuscole e minuscole. Includi il domain name dell'utente nel formato "domain\username".</block>
+  <block id="d85976ed2f1144dbbd2797382a0c3f5d" category="list-text">Seleziona il menu Azioni del volume per il quale vuoi modificare la SMB/CIFS share.</block>
+  <block id="95b77c63c8f4a77ea4b34d3539eabfc4" category="paragraph">Elimina una SMB/CIFS share per un volume quando gli utenti non ne hanno più bisogno.</block>
+  <block id="b7b8cd67828406120b442f6cf75eb0f0" category="list-text">Seleziona il menu Azioni del volume per cui vuoi eliminare la condivisione SMB/CIFS.</block>
+  <block id="7ac482c51fb54ac73dd26abf9cd12b55" category="summary">Gestisci la policy di esportazione NFS per un volume di OCI Storage Service NetApp che utilizza NFSv3 o NFSv4.1 in NetApp Workload Factory.</block>
+  <block id="db40ab5dc1b6c383012a6254560a1944" category="doc">Gestisci la policy di esportazione NFS per un volume NetApp Storage Service di OCI in NetApp Workload Factory</block>
+  <block id="a6e99fb99dca42b91522dbc06d048116" category="paragraph">Gestisci la policy di esportazione NFS per un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) che utilizza NFSv3 o NFSv4.1 in NetApp Workload Factory per controllare quali client possono accedere al volume e quali autorizzazioni di accesso hanno.</block>
+  <block id="dbbcd7344c5daaecdd41a83363d9a42d" category="paragraph">La gestione della policy di esportazione di un volume prevede l'aggiunta di regole della policy di esportazione che specificano le caratteristiche del client, il controllo degli accessi, l'accesso dei super utenti e la versione NFS. Puoi aggiungere più di una regola della policy di esportazione e assegnare una priorità alle regole.</block>
+  <block id="acb294f10d5087a552f833a5ffe0ad31" category="list-text">Per gestire la policy di esportazione NFS, devi associare un collegamento. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa attività.</block>
+  <block id="1fc3e502edc6924118e9d0f5d20f36ec" category="list-text">Un nome di netgroup preceduto dal carattere "@"</block>
+  <block id="ce552d0c5db014a81fe5afd4943c1556" category="list-text">Un domain name preceduto da un punto "."</block>
+  <block id="538676e8d2e5bb37cb96ff54e3212a69" category="list-text">Seleziona *Azioni avanzate*, quindi *Gestisci la policy di esportazione NFS*.</block>
+  <block id="59db2e7943b7e0bb339227b3bee9d0f2" category="list-text">Nella pagina Gestisci policy di esportazione NFS, fornisci quanto segue:</block>
+  <block id="375652a20d71148119fd23326b50236f" category="list-text">*Aggiungi regola della policy di esportazione*: Fornisci i seguenti dettagli e classifica le regole, partendo da #1 come regola con la massima priorità:</block>
+  <block id="1b2ac41424d2f64a7b85c4930f8a319b" category="summary">Assegna una policy di Snapshot a un volume OCI NetApp Storage Service, oppure rimuovine una, in NetApp Workload Factory in modo che il sistema crei Snapshot pianificati del volume.</block>
+  <block id="cbdfe8749faf0491b68288a168abf5a1" category="doc">Gestisci le policy di Snapshot per i volumi di OCI NetApp Storage Service</block>
+  <block id="623c815166d833f1efd06e10ac374e3b" category="paragraph">Assegna una policy di snapshot a un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per creare snapshot pianificati del volume. Una policy di snapshot definisce come il sistema crea gli snapshot per un volume.</block>
+  <block id="cd6dd23f824fe6aa9f51930662759302" category="paragraph">Le policy Snapshot per i volumi in un pool di storage OCI NSS sono gestite a livello di VM di storage.</block>
+  <block id="2e4095effb9dde4a4c2801ec356eaff1" category="list-text">Devi associare un collegamento per assegnare una policy di Snapshot. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa attività.</block>
+  <block id="6b2d94a168929b0d4f1e4a77ed282bfc" category="list-text">Seleziona il menu Azioni del volume a cui vuoi assegnare una policy di Snapshot.</block>
+  <block id="f2efe5dd9c6402fd98f0c5e405332357" category="list-text">Seleziona *Azioni avanzate*, quindi seleziona *Assegna policy di Snapshot*.</block>
+  <block id="4a08cdfe80a05cb4ee7123ca0975e48a" category="list-text">Nella finestra di dialogo Assegna policy di Snapshot, seleziona la policy di Snapshot da assegnare al volume e rivedi la pianificazione della policy.</block>
+  <block id="21cdcd0d506ae0a4417ffbb1325f31fd" category="paragraph">Rimuovi una policy di Snapshot da un volume quando non vuoi più Snapshot pianificate di quel volume.</block>
+  <block id="517fb040a13bb6533ffb0ec5779475b0" category="inline-xref">assegnare una policy Snapshot a un volume</block>
+  <block id="de1bd687273d989a9d09aa11496b48f9" category="list-text">Segui i passaggi per <block ref="00ce37cf86423c18d08e09eefa746396" category="inline-xref-macro-rx"></block>finché non apri la finestra di dialogo Assegna policy di Snapshot.</block>
+  <block id="b10bbab1590e391289379b3fee8e1117" category="summary">Regola la capacità di storage SSD di un pool di storage di Oracle Cloud Infrastructure NetApp Storage Service e abilita la gestione automatica degli inode in NetApp Workload Factory.</block>
+  <block id="6a67677893969c69f33419557533e3df" category="doc">Gestisci la capacità e gli inode del pool di storage OCI NSS in NetApp Workload Factory</block>
+  <block id="0efe58a54599e81cd3be17095bc94b76" category="paragraph">Regola la capacità di storage delle unità a stato solido (SSD) di un pool di storage Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per adattarla alle esigenze dei carichi di lavoro con set di lavoro attivi variabili. Aumenta la capacità quando l'utilizzo supera la soglia impostata oppure riducila per risparmiare quando non hai bisogno dei set di lavoro. Puoi anche abilitare la gestione automatica degli inode per aumentare il numero di inode per volume fino al limite consentito.</block>
+  <block id="2a30d5e4df688ab1b2ca79de7f4b2c63" category="section-title">Regola manualmente la capacità del pool di storage</block>
+  <block id="7fb44bd9d85bd346b8b5033258826b8a" category="paragraph">Con la capacità elastica del pool di storage, puoi regolare dinamicamente la capacità dei tuoi pool di storage in base alle esigenze dei tuoi carichi di lavoro.</block>
+  <block id="d702af2e56b45147a7a420365e701dbc" category="list-text">Devi <block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block> in Workload Factory per completare questa attività.</block>
+  <block id="3e60d1f59d90064c4da7165a3dd50d6e" category="list-text">Seleziona il menu azioni del pool di storage di cui vuoi regolare la capacità, quindi seleziona *Manage*.</block>
+  <block id="f66d4b5864de40b0a351d8c03b5b846f" category="list-text">In Informazioni e configurazioni, passa il puntatore sulla riga *Distribuzione della capacità* e seleziona l'icona della matita.</block>
+  <block id="01323664da9bc85363cf1e5de4a0039e" category="list-text">Nella finestra di dialogo *Regola capacità SSD*, immetti un numero per *Capacità allocata*.</block>
+  <block id="b028d373c72d0a359440d48380a30b18" category="paragraph">La capacità SSD per il pool di storage è regolata sul nuovo valore.</block>
+  <block id="e894990c017f25cbd13c9cea53a4679e" category="section-title">Abilita la gestione degli inode</block>
+  <block id="3e78db2a6f80b9e16d5bc8ba422e680a" category="paragraph">Workload Factory esegue la scansione del pool di storage OCI NSS ogni 30 minuti per verificare gli inode di volume disponibili e controllare se è necessario aggiungere inode incrementali. Il conteggio aumenta in base alle soglie di gestione automatica degli inode.</block>
+  <block id="046848bd3a652556bd1bf342823d8da0" category="list-text">Per gestire automaticamente gli inode dei volumi, devi associare un collegamento. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa attività.</block>
+  <block id="44cb189ea526713d1f253146f68542f4" category="list-text">Seleziona il menu delle azioni del pool di storage per abilitare la gestione automatica degli inode, quindi seleziona *Gestisci*.</block>
+  <block id="0d45afbbe3e25a6bb818001f5e863705" category="list-text">Nella sezione Informazioni e configurazioni, passa il cursore sulla riga *Gestione automatica degli inode* e seleziona l'icona della matita.</block>
+  <block id="5cc28083566121fcc008e3e0e244668a" category="list-text">Nella finestra di dialogo *Gestione automatica degli inode*, inserisci quanto segue:</block>
+  <block id="50025d40f971e81f20e7c9564c007942" category="list-text">*Aumento della soglia*: Inserisci la percentuale massima di aumento per il numero di inode (file) per volume.</block>
+  <block id="637eaabab847c27a5266da52c7e59aa5" category="list-text">*Aumento incrementale*: Inserisci la percentuale per aumentare in modo incrementale il numero di inode (file).</block>
+  <block id="f3b143a9de0f13fef67e84a07c63991e" category="paragraph">La gestione automatica degli inode è abilitata per il pool di storage.</block>
+  <block id="bfe91df2f9625f40dd5cfee480e82027" category="list-text"><block ref="bfe91df2f9625f40dd5cfee480e82027" category="inline-link-macro-rx"></block></block>
+  <block id="bf7e7c666f3490d14d171c22baf48a8f" category="inline-link-macro">Connettiti a un sistema OCI NSS tramite un collegamento</block>
+  <block id="a3ae04c8d5cbd2e8034f9b80e566d7ae" category="list-text"><block ref="a3ae04c8d5cbd2e8034f9b80e566d7ae" category="inline-link-macro-rx"></block></block>
+  <block id="d7d71599e0f0b5edacb405e339b2c1b4" category="summary">Gestisci i tag del pool di storage per un sistema OCI NetApp Storage Service in NetApp Workload Factory.</block>
+  <block id="4efea3c5ca084c9b0cda15dc08ea8d6e" category="doc">Gestisci le impostazioni di sistema di OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="c985fc16ecaecfbe3faafe26985328b0" category="paragraph">Gestisci le impostazioni di un sistema Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per mantenere le tue risorse organizzate con i tag.</block>
+  <block id="d330ecd0c0413efef0c8dc0e1e6295ed" category="paragraph">I tag possono aiutarti a categorizzare le tue risorse. Puoi aggiungere, modificare e rimuovere i tag per un pool di storage in qualsiasi momento in NetApp Workload Factory.</block>
+  <block id="b5a19e1eca928ec2881117addf4e6af3" category="list-text">Nell'*Inventory*, seleziona il menu delle opzioni del pool di storage da aggiornare, quindi seleziona *Manage storage pool tags*.</block>
+  <block id="11f977ed0c3c52f481cf992261eb1b08" category="list-text">Nella finestra di dialogo *Gestisci tag del pool di storage*, aggiungi, modifica o rimuovi i tag secondo necessità.</block>
+  <block id="f19b2be68746ee4e7eff4ca687e9559e" category="inline-link-macro">Scopri gli agenti AI in Workload Factory</block>
+  <block id="1f258c8561227fca4e401027d6141589" category="list-text"><block ref="1f258c8561227fca4e401027d6141589" category="inline-link-macro-rx"></block></block>
+  <block id="530d6dca6aee67b7402b0182042d46ef" category="summary">Regola manualmente le dimensioni del volume di OCI NetApp Storage Service oppure attiva la crescita automatica del volume in NetApp Workload Factory.</block>
+  <block id="e11e212119e3ec9a011f764b0feab863" category="doc">Gestire la capacità del volume di OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="72b8b993fd2f58309e12229347549b3f" category="paragraph">Regola la capacità del volume di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory in base alle tue esigenze. Aumenta o diminuisci manualmente le dimensioni del volume oppure attiva l'espansione automatica del volume per consentire a Workload Factory di gestire la capacità per te.</block>
+  <block id="43019896dec21cf294f043869a0c33c3" category="section-title">Imposta l'aumento automatico del volume</block>
+  <block id="dc5adf31b8250058286956cc93478132" category="list-text">Per abilitare l'espansione automatica del volume, devi associare un collegamento. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa attività.</block>
+  <block id="b257106d0188d8bb262d3853a805ec0e" category="list-text">Seleziona il menu delle azioni relativo al volume che desideri modificare.</block>
+  <block id="976cc2d757a2c71442007a161b30f5b8" category="paragraph">Specifica la dimensione massima di crescita del volume e l'unità di misura. La dimensione massima di crescita non può essere inferiore alla dimensione corrente del volume.</block>
+  <block id="796d80c3f84af944fb931572d62289b9" category="paragraph">Puoi regolare la capacità del volume aumentando o diminuendo la dimensione di provisioning di un volume.</block>
+  <block id="9f3b23b74391028d8baa89f340a7a030" category="list-text">Per regolare la capacità del volume, devi associare un collegamento. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa attività.</block>
+  <block id="cf9e71a37f86278966c035df0f92fdfc" category="inline-link-macro">Gestisci la capacità e gli inode del pool di storage OCI NSS</block>
+  <block id="b76391872b87be078b495b4e844ebd31" category="list-text"><block ref="b76391872b87be078b495b4e844ebd31" category="inline-link-macro-rx"></block></block>
+  <block id="17cc6750b1b7e8e8b266fada5d3cd08c" category="summary">Modifica i tag dei volumi e imposta l'efficienza dello storage per i volumi di OCI NetApp Storage Service in NetApp Workload Factory.</block>
+  <block id="e38701e5774683afcd370a1b119d8dd1" category="doc">Gestisci le impostazioni del volume di OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="e054f2c1cae4ac7d5d0fe2add7fe03c4" category="paragraph">Personalizza le impostazioni dei volumi di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per adattarle alle esigenze della tua organizzazione. Puoi modificare i tag dei volumi per categorizzare le risorse e impostare l'efficienza dello storage per ottimizzare lo spazio e ridurre i costi.</block>
+  <block id="204c6a927fa2852aabef359725cf8b98" category="paragraph">Devi <block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block> in Workload Factory per completare queste attività.</block>
+  <block id="f734743605552a23e23b3472fe4f8c34" category="paragraph">I tag possono aiutarti a categorizzare le tue risorse. Puoi aggiungere, modificare e rimuovere i tag dei volumi in qualsiasi momento per i volumi OCI NSS in NetApp Workload Factory.</block>
+  <block id="178551700d779652373d8b092e4bcb28" category="list-text">Seleziona il menu Azioni relativo al volume di cui desideri modificare i tag.</block>
+  <block id="9cc99dadc14bc520a81b2a84e58d5f57" category="list-text">Seleziona *Azioni di base*, quindi *Gestisci tag del volume*.</block>
+  <block id="084556c41eec330b6dabefecd3cc0b4b" category="list-text">Nella pagina Gestisci tag del volume, puoi aggiungere, modificare o rimuovere i tag.</block>
+  <block id="6415db99e2c59503028b6b5bdd0e1e85" category="section-title">Imposta l'efficienza di storage del volume</block>
+  <block id="9cc7ccca0ff0a5fa68a113810ffcd2b5" category="paragraph">Attiva o disattiva l'efficienza dello storage dopo aver creato un volume.</block>
+  <block id="3af33771821ee804e8f7f72f35b5bb17" category="list-text">Seleziona il menu Azioni per il volume di cui desideri aggiornare l'impostazione di efficienza dello storage.</block>
+  <block id="1911fcb0706b78423d851ab6409b32f9" category="inline-link-macro">Creare un volume OCI NSS</block>
+  <block id="ab745f1633a3c7912ac1587d4443df48" category="list-text"><block ref="ab745f1633a3c7912ac1587d4443df48" category="inline-link-macro-rx"></block></block>
+  <block id="a4faca3319f85bae1eea41e243b35016" category="inline-link-macro">Modifica la politica di tiering di un volume OCI NSS</block>
+  <block id="e066ab5934e481cff805e4f2def49504" category="list-text"><block ref="e066ab5934e481cff805e4f2def49504" category="inline-link-macro-rx"></block></block>
+  <block id="f4b95c7459b1aaf322847ebc326f7e99" category="summary">Esamina le autorizzazioni di Oracle Cloud Infrastructure NetApp Storage Service e le policy IAM cross-tenancy di cui NetApp Workload Factory ha bisogno per accedere alle risorse nel tuo tenant OCI.</block>
+  <block id="090e213a68e49d514e3072fdd132e6de" category="paragraph">Esamina le policy IAM e le autorizzazioni che NetApp Workload Factory richiede per gestire le risorse di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) nel tuo tenant. Usa queste informazioni per creare la policy tra tenant che concede a Workload Factory l'accesso.</block>
+  <block id="1f9a9fba7a14cd11bad50120e99c1a42" category="paragraph">Quando crei una policy cross-tenancy che ammette l'identità di Workload Factory nel tuo tenancy, Workload Factory chiama le API OCI usando tale identità NetApp. OCI verifica ogni richiesta in base alle autorizzazioni che hai concesso.</block>
+  <block id="f6d7cd895a5b78b97bdb5df15707f57b" category="paragraph">NetApp gestisce il<block ref="f63a6c03aa486b2bcf7020e121191309" prefix=" " category="inline-code"></block> gruppo in una tenancy OCI di proprietà di NetApp. Definisci una policy cross-tenancy nel compartimento root della tenancy che concede a questo gruppo un insieme ristretto ed esplicito di autorizzazioni nella tua tenancy. OCI valuta ogni chiamata API in base a questa policy. Puoi verificare e revocare la policy in qualsiasi momento.</block>
+  <block id="f8cc427d88e70778f535e7416b2d1cc9" category="paragraph">Facoltativamente, per applicare il principio del privilegio minimo, sostituisci "in tenancy" con "in compartment &lt;name&gt;" in ogni riga del criterio.</block>
+  <block id="8d060a8c4d65e4c961e1476b22150678" category="paragraph">Crea questa policy nel compartimento root della tua tenancy. La policy elenca le autorizzazioni esatte che Workload Factory può usare e OCI verifica ogni richiesta API in base a essa. Puoi rivedere la policy in OCI Console e revocarla in qualsiasi momento per interrompere l'accesso.</block>
+  <block id="e25af0480ccd675b6ee559cd052cb45b" category="paragraph">Sono disponibili le seguenti politiche di autorizzazione:</block>
+  <block id="44dfaa2bdc05adb2dba3889b32d498a1" category="list-text">*Operazioni e risoluzione dei problemi*: Esegui attività operative come regolare la capacità del sistema storage e risolvere i problemi delle configurazioni del tuo sistema storage.</block>
+  <block id="cea44dd95c7e33349a07f5d1e7dd5c85" category="paragraph">Esamina ciascuna autorizzazione, il suo scopo e la policy di autorizzazione che la include.</block>
+  <block id="2eab54df2de6a7a3bf5cb0032da8d282" category="example-title">Tabella delle autorizzazioni per OCI NetApp Storage Service</block>
+  <block id="6a61982dbf896416e7b7857a31af860f" category="cell">Visualizza i dettagli della tenancy</block>
+  <block id="6e4e8c67855795063cfe2770b0bccead" category="cell">ispeziona le tenancy</block>
+  <block id="d678e4aa669a01f41e3de2c08babbdb3" category="cell">Visualizza i compartimenti</block>
+  <block id="f5223171ad1bebe205bbe321bf082e21" category="cell">compartimenti di lettura</block>
+  <block id="3fd991f28fcc6da1bf130df7e174d985" category="cell">Visualizza le istanze di calcolo</block>
+  <block id="b13cd8851256386695df49fd231f3e9f" category="cell">leggere la famiglia di istanze</block>
+  <block id="76ea5303135be1f4b86e337a62222958" category="cell">Visualizza le metriche delle risorse di storage</block>
+  <block id="b7c87e4ceffc7b6aaa8a1cb21de07489" category="cell">metriche di lettura</block>
+  <block id="c6dc4ea09946f07930549f038558a72f" category="cell">Leggi il contenuto del log</block>
+  <block id="9b740f32cddd63ed1a0a3a08f1b677cd" category="cell">leggi log-content</block>
+  <block id="a74f9f7b2e140b6baf7cd228f441b9dc" category="cell">Usa le risorse di rete</block>
+  <block id="d1e1403a85fd4e3840ce0fb66afbf522" category="cell">usa virtual-network-family</block>
+  <block id="3a06450d0a86910398685911934c1528" category="cell">Visualizza le risorse file storage</block>
+  <block id="c735ade3b8f8671e6ab3e35a51a65a7b" category="cell">leggi la famiglia di file</block>
+  <block id="5b1f76f034e59064c929ac9f7ce335aa" category="cell">Gestire la funzione di collegamento</block>
+  <block id="7849724ba7592309e4fa55c4e45869bd" category="cell">gestisci functions-family</block>
+  <block id="3865b6d2774a813d2774351a0f6386e9" category="cell">Visualizza i gruppi di log</block>
+  <block id="1598fb6041bd454dd927aefb62061188" category="cell">leggere i log-groups</block>
+  <block id="eedb432e7d8a7880eb942cc52ad3fb2d" category="cell">Visualizza i pool di storage</block>
+  <block id="5c15edbae4d50e7b4a8ba145f006cdfb" category="cell">read netapp-storage-pool</block>
+  <block id="bf3886af02234648c23fa9704196434e" category="cell">Visualizza le VM di storage</block>
+  <block id="06e65ae8acaaa16866e27c0c88fcb1d2" category="cell">lettura netapp-svm</block>
+  <block id="73f9fbf8aa420f5beded3b1a5a23414b" category="cell">Visualizza le richieste di lavoro</block>
+  <block id="92bb572d5d1efbdbc041dda7b98da5a4" category="cell">leggi netapp-work-request</block>
+  <block id="26b3f6e9e378099432f44afa38053350" category="summary">Inizia a utilizzare Oracle Cloud Infrastructure NetApp Storage Service in NetApp Workload Factory aggiungendo le credenziali, creando un collegamento e individuando un sistema storage.</block>
+  <block id="13176ff3af9d2635c1959124aab044e5" category="doc">Guida rapida per OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="440bb38ff229adb1424ea08c669c0bc8" category="paragraph">Per iniziare a utilizzare Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory, aggiungi le credenziali e le autorizzazioni, crea un collegamento se necessario e crea o individua un sistema storage per poter iniziare a gestire le tue risorse OCI NSS.</block>
+  <block id="aff6fa6ed6f76e81ab57971c2e2ec90b" category="paragraph"><block ref="8e78b98d3ec3e8310cb1961b36d417e0" category="inline-link-macro-rx"></block>. L'aggiunta delle credenziali include la selezione delle funzionalità del carico di lavoro e la creazione delle policy IAM per le autorizzazioni richieste.</block>
+  <block id="2b913de0eb628919bdfdc9a941ae8854" category="paragraph">Questo passaggio è facoltativo. Per eseguire alcune attività di gestione dalla NetApp Console, ti serve un link a NetApp Workload Factory. Un link utilizza OCI Functions per creare una relazione di fiducia e la connettività con i tuoi sistemi OCI NSS.</block>
+  <block id="6792209dab02bb0f6f32ae59b05d7913" category="paragraph">Individua un pool di storage per iniziare a gestire le tue risorse OCI NSS in Workload Factory. In <block ref="7532dfde8c533672ea63a5b546224a97" category="inline-link-macro-rx"></block>, seleziona *Storage*, poi *Management* e infine *Discoverable systems*. <block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>.</block>
+  <block id="949ad27d95e4004c303e949b77be1710" category="summary">Separa un NetApp Storage Service OCI FlexVol volume clonato dal volume d'origine in NetApp Workload Factory per rendere il clone un normale FlexVol volume di lettura/scrittura.</block>
+  <block id="bede7ee78ea1b1feefe5197389a75284" category="doc">Dividi un volume OCI NetApp Storage Service clonato in NetApp Workload Factory</block>
+  <block id="c004aa25a194618a82e47b511cc3bf6b" category="paragraph">Separa un volume di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) FlexVol clonato dal volume d'origine per rendere il clone un normale volume FlexVol di lettura/scrittura in NetApp Workload Factory.</block>
+  <block id="888f7a1658a81737e337a260770c0275" category="paragraph">I dati sono accessibili sul clone e sul volume d'origine durante lo split. Il processo di split aggiorna solo i metadati e richiede attività di I/O minime. Non viene copiato alcun blocco di dati.</block>
+  <block id="028c40c53509ac08f9f4b412c95c11fe" category="paragraph">Le seguenti condizioni si applicano all'operazione clone split:</block>
+  <block id="cd40eb6eb4b7b333b64eda96179b9b6f" category="list-text">Non puoi creare nuove istantanee del FlexClone volume durante l'operazione di suddivisione.</block>
+  <block id="ea6a0197e9e592b98be457093a933a72" category="list-text">Non puoi separare un volume FlexClone dal volume d'origine se il volume FlexClone appartiene a una relazione di protezione dei dati.</block>
+  <block id="c068147ac3e67fabd4de53ecea7fdcf4" category="paragraph">Prima di suddividere un volume clonato, devi soddisfare questi requisiti:</block>
+  <block id="c66533925504a221279c5747c41db8d5" category="list-text">Per eseguire il clone split di un volume clonato, devi associare un collegamento. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. Dopo aver associato il collegamento, torna a questa procedura.</block>
+  <block id="345009f1c1c55222597a70e76e94a605" category="list-text">Seleziona il menu Azioni del volume clonato da suddividere.</block>
+  <block id="941159f93a7ad3f349ec2dc3995575ce" category="list-text">Nella finestra di dialogo "Split volume", conferma la divisione.</block>
+  <block id="14db6f1f3b6b0b74ee1ecc27ed648a51" category="paragraph">Il volume clonato viene separato dal volume d'origine e appare in Esplora volumi come un normale volume FlexVol.</block>
+  <block id="c0d6b469185342323390f979d0d2fc26" category="summary">Visualizza i volumi nei pool di storage OCI NetApp Storage Service e i relativi dettagli nell'Esplora volumi di NetApp Workload Factory.</block>
+  <block id="06ddfbb70560cc4669dbd368aa89d41a" category="doc">Visualizza i dettagli del volume di OCI NetApp Storage Service in NetApp Workload Factory</block>
+  <block id="93f03b5dd162bed1243bedfb9f7c246e" category="paragraph">Visualizza i volumi nei pool di storage di Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) e i relativi dettagli in NetApp Workload Factory per verificare come è configurato ciascun volume.</block>
+  <block id="c223b7ac4c24cf0e2b42d4f5c6be6441" category="inline-link-macro">Concedi le credenziali con il criterio di autorizzazione _visualizza, pianifica e analizza_</block>
+  <block id="34dee9fdfb94298cb03d1187763ac144" category="paragraph">Devi <block ref="a6d355901b639d229c6df0931246291b" category="inline-link-macro-rx"></block> in Workload Factory.</block>
+  <block id="cb387d873a4b1bd17e081c041bf4e99e" category="list-text">Esamina la tabella dei volumi, che mostra dettagli quali il nome del volume, il pool di storage, la VM di storage, il protocollo e la capacità.</block>
+  <block id="ea6812e30cc45526436f048ccd5f572c" category="list-text">Seleziona il menu Azioni per il volume, quindi *Azioni di base* e infine *Visualizza dettagli del volume*.</block>
+  <block id="b8d6ca04166532e7b59a1c6e87c30636" category="paragraph">I dettagli relativi al volume includono le seguenti sezioni:</block>
+  <block id="2c7c359dfeeb0109ac63a831c72c76d1" category="list-text">Dettagli generali</block>
+  <block id="f0bac093bb884df2891d32385d053788" category="list-text">Distribuzione</block>
+  <block id="7746816aa0289a334a323076c8c2dda4" category="list-text">Consumo</block>
+  <block id="bf733d8a933c1601697f364223fc7ecb" category="list-text">Accesso</block>
+  <block id="83f1d9ca1a0c4c2fc51a371c0d773f76" category="list-text">Protezione</block>
+  <block id="3416bbe611d61b114b397ac04a76f64b" category="list-text"><block ref="3416bbe611d61b114b397ac04a76f64b" category="inline-link-macro-rx"></block></block>
+  <block id="59bbca898c560d9c9e7282adcd7eb269" category="sidebar">Guida rapida per FSx per ONTAP</block>
+  <block id="ec9ebf08a35e7763ec42c9ca8bbe6636" category="sidebar">Aggiungi le credenziali AWS al tuo account Workload Factory</block>
+  <block id="7f0d95deca8d1d701f79603dcb5fa139" category="sidebar">Aggiungi le credenziali OCI al tuo account Workload Factory</block>
+  <block id="3009a9d05be0294d5b848644b06cd643" category="sidebar">Scopri i pool di storage OCI</block>
+  <block id="9010d67253947576c69ded85d9f80973" category="sidebar">Connettiti a un sistema storage tramite un collegamento</block>
+  <block id="891f5e381c1269a6cf8a1731c16049a3" category="sidebar">Gestisci OCI NetApp Storage Service in Workload Factory</block>
+  <block id="5bd7a1b91fdbb06862dd360b4536dbf4" category="sidebar">Implementa le best practice per i pool di storage</block>
+  <block id="98282fc52ae42c2fa4d8addf091470c2" category="sidebar">Implementa configurazioni del pool di storage ben progettate</block>
+  <block id="feb5b4eb2cc5b071950e00ce0dc0bf5b" category="sidebar">Gestisci i pool di storage</block>
+  <block id="c1b2eeb6111a978d99988c8b40b18274" category="sidebar">Gestisci la capacità e gli inode del pool di storage</block>
+  <block id="bff38dcfa66c3d8d469fcf42b62b9ba1" category="sidebar">Gestisci le impostazioni del pool di storage</block>
 </blocks>

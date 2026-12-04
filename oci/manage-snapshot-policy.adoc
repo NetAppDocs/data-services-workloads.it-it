@@ -1,0 +1,57 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-snapshot-policy.html 
+keywords: assign snapshot policy, change snapshot policy, remove snapshot policy, snapshot policies, snapshot schedule, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: Assegna una policy di Snapshot a un volume OCI NetApp Storage Service, oppure rimuovine una, in NetApp Workload Factory in modo che il sistema crei Snapshot pianificati del volume. 
+---
+= Gestisci le policy di Snapshot per i volumi di OCI NetApp Storage Service
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Assegna una policy di snapshot a un volume Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) in NetApp Workload Factory per creare snapshot pianificati del volume. Una policy di snapshot definisce come il sistema crea gli snapshot per un volume.
+
+Le policy Snapshot per i volumi in un pool di storage OCI NSS sono gestite a livello di VM di storage.
+
+
+
+[[assign-a-snapshot-policy-to-a-volume]]
+== Assegna una policy di Snapshot a un volume
+
+Puoi assegnare una policy di Snapshot a un singolo volume per creare Snapshot pianificati per tale volume.
+
+.Prima di iniziare
+* Devi link:add-credentials-oci.html["concedere le credenziali con la policy di autorizzazione _operations and remediation_"^] in Workload Factory.
+* Devi associare un collegamento per assegnare una policy di Snapshot. link:create-link.html["Scopri come associare un collegamento esistente o creare e associare un nuovo collegamento"^]. Dopo aver associato il collegamento, torna a questa attività.
+
+
+[[assign-snapshot-policy]]
+.Passaggi
+. Accedi al link:https://console.netapp.com["NetApp Console"^].
+. Seleziona il menu image:workloads-menu-icon.png["L'icona del menu hamburger serve per passare a Workloads, la voce di menu di Workload Factory"], *Carichi di lavoro* > *Esplora volumi* > *OCI NetApp Storage Service*.
+. Seleziona il menu Azioni del volume a cui vuoi assegnare una policy di Snapshot.
+. Seleziona *Azioni avanzate*, quindi seleziona *Assegna policy di Snapshot*.
+. Nella finestra di dialogo Assegna policy di Snapshot, seleziona la policy di Snapshot da assegnare al volume e rivedi la pianificazione della policy.
+. Seleziona *Assegna*.
+
+
+.Risultato
+La policy di Snapshot è assegnata al volume.
+
+
+
+[[remove-a-snapshot-policy-from-a-volume]]
+== Rimuovere una policy di Snapshot da un volume
+
+Rimuovi una policy di Snapshot da un volume quando non vuoi più Snapshot pianificate di quel volume.
+
+.Passaggi
+. Segui i passaggi per <<assign-snapshot-policy,assegnare una policy Snapshot a un volume>>finché non apri la finestra di dialogo Assegna policy di Snapshot.
+. Nella finestra di dialogo Assegna policy di Snapshot, seleziona *None* per rimuovere la policy di Snapshot.
+. Seleziona *Assegna*.
+
+
+.Risultato
+La policy di Snapshot viene rimossa dal volume.
